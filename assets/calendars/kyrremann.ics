@@ -3,97 +3,8 @@ VERSION:2.0
 PRODID:icalendar-ruby
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
-DTSTAMP:20261112T063838Z
-UID:99ec0d3d-e82e-4464-aa7d-cdaeed89b763
-DTSTART;TZID=Europe/Oslo:20261125T190000
-DTEND;TZID=Europe/Oslo:20261125T235900
-DESCRIPTION:Venue: John Dee\nTags: metal\, electronica\, experimental\n\nMA
- STER BOOT RECORD og Fulci kommer til John Dee 25. november med arottenbit 
- som support!\n\nDet elektroniske metal-prosjektet **MASTER BOOT RECORD** l
- edes av den italienske multiinstrumentalisten\, produsenten og låtskriver
- en Vittorio D’Amore. Siden oppstarten i 2016 har han smeltet sammen heav
- y metal og synthbasert elektronika til et helt særegent lydbilde. Live ha
- r prosjektet vært stadig mer aktivt siden 2022\, med gitarvirtuos Edoardo
-  Taddei og trommeslager Giulio Galati med på laget.\n\n**Fulci** er ikke 
- bare et death metal-band – det er en cinematisk horroropplevelse. Med et
-  bandnavn hentet fra «Godfather of Gore»\, Lucio Fulci\, forener det ita
- lienske bandet sine to største lidenskaper: death metal og skrekkfilm. Dy
- pt inspirert av den blodige estetikken og atmosfæren i Fulcis filmer\, hy
- ller de mesteren gjennom konseptalbum som oversetter hans visjon til ekstr
- em musikk.\n\n**arottenbit** er et eksperimentelt musikkprosjekt startet i
-  2008 i Milano av den italienske lydteknikeren Alessandro «Otto» Galli. 
- Med en kompromissløs tilnærming til elektronisk musikk blander prosjekte
- t sludge metal\, techno og hardcore punk – og gjør Game Boy til et soni
- sk våpen som knuser enhver form for nostalgi.\n\n--\n \nBill. kr. 315\,- 
- + bill.avg.\n \n18 års aldersgrense med legitimasjonsplikt. Ingen vergeor
- dning. Gyldig legitimasjon er fysisk nasjonalt ID-kort\, pass\, fysisk fø
- rerkort eller bankkort med bilde. Digital legitimasjon (digitalt førerkor
- t eller Bank-ID) eller bilde av legitimasjon er ikke gyldig legitimasjon.\
- n \nArrangementet har ståplasser.\n \nDørene åpner kl. 19.00. Arrangeme
- ntet starter ca. 1 time etter dørene åpner. NB! Det anbefales å komme i
-  god tid før arrangementet starter da det kan bli kø.\n\nTickets: https:
- //www.ticketmaster.no/event/219736006\n
-LOCATION:John Dee
-SUMMARY:MASTER BOOT RECORD x Fulci
-X-WR-CALNAME:oslogigguide
-X-WR-TIMEZONE:Europe/Oslo
-X-PUBLISHED-TTL:PT24H
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261112T063838Z
-UID:e898f6b8-25c7-47b9-9d24-4c697e7526b9
-DTSTART;TZID=Europe/Oslo:20261126T200000
-DTEND;TZID=Europe/Oslo:20261126T230000
-DESCRIPTION:Venue: Revolver\nTags: post-hardcore\, shoegaze\n\nTramhaus is 
- a live wire five-piece band from Rotterdam\, heralded for their energetic 
- shows and riveting song material. The band is known for their broad and ev
- er-electrifying sound that reaches from post-hardcore to shoegaze to punk 
- rock. This amalgam is a product of the diverse and rich musical tastes of 
- its members. Nonetheless\, in a live setting the band forms a strong union
- . It makes sure to grab the audience from the first to the last note in a 
- maelstrom of emotions. In its short existence\, the symbiotic group toured
-  endlessly\, gaining popularity along the way.\n\nTickets: https://revolve
- roslo.ticketco.events/no/nb/e/tramhous_nl__revolver\n
-LOCATION:Revolver
-SUMMARY:Tramhaus (NL) // Supp.: Faceshopping
-X-WR-CALNAME:oslogigguide
-X-WR-TIMEZONE:Europe/Oslo
-X-PUBLISHED-TTL:PT24H
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261112T063838Z
-UID:107759ae-4d12-47fa-8a1d-93732abfe41b
-DTSTART;TZID=Europe/Oslo:20261121T190000
-DTEND;TZID=Europe/Oslo:20261121T235900
-DESCRIPTION:Venue: Rockefeller\nTags: punk\, rock\n\nAktiv Dödshjelp er kj
- ent for sine eksplosive liveshow\, humoristiske tekster og umiddelbare lå
- ter. Lørdag 21. november inntar de Rockefeller!\n\nEtter å ha sluppet de
- t Spellemann-nominerte albumet *Send Dudes* i 2024\, har de overbevist ove
- r 30.000 publikummere i inn- og utland om sin velfortjente plass på den n
- orske punk-scenen. \n\nI kjølvannet av albumsuksessen solgte de ut både 
- Parkteatret og Sentrum Scene\, fylte by:Larm Black og Øya til randen\, i 
- tillegg til å turnere i Tyskland\, Nederland og Skandinavia. \n\n«Punkba
- ndet leverer deilig gitarriff og et stadionrefreng som drar tankene mot Tu
- rbonegro.»\n**– NRK P3**\n\n«Rocken er faen ikke død.»\n**– GAFFA 
- (6/6)**\n \n«Perfekt\, unnasluntrende passe samfunnskritisk poppunk med d
- e morsomste punktekstene siden Turbonegro solgte pizza.» \n**– VG**\n\n
- --\n \nBill. kr. 405\,- + bill.avg.\n \n18 års aldersgrense med legitimas
- jonsplikt. Ingen vergeordning. Gyldig legitimasjon er fysisk nasjonalt ID-
- kort\, pass\, fysisk førerkort eller bankkort med bilde. Digital legitima
- sjon (digitalt førerkort eller Bank-ID) eller bilde av legitimasjon er ik
- ke gyldig legitimasjon.\n \nArrangementet har ståplasser.\n \nDørene åp
- ner kl. 19.00. Arrangementet starter ca. 1 time etter dørene åpner. NB! 
- Det anbefales å komme i god tid før arrangementet starter da det kan bli
-  kø.\n\nTickets: https://www.ticketmaster.no/event/2017832082\n
-LOCATION:Rockefeller
-SUMMARY:Aktiv Dödshjelp
-X-WR-CALNAME:oslogigguide
-X-WR-TIMEZONE:Europe/Oslo
-X-PUBLISHED-TTL:PT24H
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261112T063838Z
-UID:bd319fd4-7996-4d4d-8a31-5449785485e5
+DTSTAMP:20261202T081056Z
+UID:3c347566-42d6-4da1-9d0e-661ce1e12a38
 DTSTART;TZID=Europe/Oslo:20270209T190000
 DTEND;TZID=Europe/Oslo:20270209T235900
 DESCRIPTION:Venue: Rockefeller\nTags: stonermetal\, psychedelicrock\, prog\
@@ -123,8 +34,8 @@ X-WR-TIMEZONE:Europe/Oslo
 X-PUBLISHED-TTL:PT24H
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261112T063838Z
-UID:3d58b17d-2d2c-43a7-b2fb-363b7ca879e3
+DTSTAMP:20261202T081056Z
+UID:9b316e53-50c9-41f6-9aaf-fc9fa8f7ba77
 DTSTART;TZID=Europe/Oslo:20261217T190000
 DTEND;TZID=Europe/Oslo:20261217T220000
 DESCRIPTION:Venue: Parkteatret Scene\nTags: Metall\, Heavy Metal\n\n\n\nTic
@@ -136,32 +47,8 @@ X-WR-TIMEZONE:Europe/Oslo
 X-PUBLISHED-TTL:PT24H
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261112T063838Z
-UID:ed4c9b10-b0df-4a26-8de4-e035123a54c9
-DTSTART;TZID=Europe/Oslo:20261113T200000
-DTEND;TZID=Europe/Oslo:20261113T230000
-DESCRIPTION:Venue: Vaterland\nTags: Rock\, Stoner\, Dessertrock\n\nLIVE WIR
- E CONCERTS I SAMARABIED MED VATERLAND PRESENTERER\nVALLEY OF THE SUN\n\nPo
- wertrio-begrepet kan innimellom oppleves som noe utvannet. Det er liksom i
- kke alltid tilstrekkelig med power for å rettferdiggjøre bruken. I tilfe
- llet Valley of The Sun er det liten tvil. Ørkenrokkerne fra Cincinatti\, 
- Ohio er like uteomjordisk tunge\, som de er tight\, catchy og overbevisend
- e. Bandets sound sammenliknes ofte med sjangerstorheter som Fu Manchu\, Ky
- uss\, Truckfighters og Soundgarden\, store sko som bandet fyller med strak
-  rist og påfølgende skudd rakt i krysset der melodiøs tungrock møter s
- olbrent ørken. Du vet allerede hva det går i - riff\, sylskarp melodi og
-  groove for days levert av et band som lab-dyrket for akkurat den komboen 
- som for nakken til å svinge og live til å leke.\n\nTickets: https://www.
- ticketmaster.no/event/1567562727\n
-LOCATION:Vaterland
-SUMMARY:Valley Of The Sun (US)
-X-WR-CALNAME:oslogigguide
-X-WR-TIMEZONE:Europe/Oslo
-X-PUBLISHED-TTL:PT24H
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261112T063838Z
-UID:c26c8592-7ab0-4c58-abe4-8402a6cdc61a
+DTSTAMP:20261202T081056Z
+UID:593dd768-08be-490e-9628-c0f7c0ec919e
 DTSTART;TZID=Europe/Oslo:20261216T200000
 DTEND;TZID=Europe/Oslo:20261216T230000
 DESCRIPTION:Venue: Vaterland\nTags: Postrock\, Rock\, Metal\n\nDe Sveitsisk
@@ -196,107 +83,8 @@ X-WR-TIMEZONE:Europe/Oslo
 X-PUBLISHED-TTL:PT24H
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261112T063838Z
-UID:ba7a9c00-5f0f-45cf-a578-47d670c24879
-DTSTART;TZID=Europe/Oslo:20261118T190000
-DTEND;TZID=Europe/Oslo:20261118T230000
-DESCRIPTION:Venue: Revolver\nTags: goth\, dark\, batplanet\n\nBlood and Sun
-  is dark folk written by Luke Tromiczak and performed by a rotating group 
- of musicians from across the United States. Ritualistic\, powerful\, and p
- rofound—Blood and Sun weaves traditional folk sorrow with North American
-  vastness\, spiritual intensity\, and a love of mytho-poetic realms. They 
- channel a form of dark-folk that requires no façade\, only voice\, string
- s\, the percussive heart\, and the gravity of existence. Every song is a s
- pell carried by a deep voice and raw presence. Their performances are like
-  a bonfire: Warming\, challenging\, clarifying. \n\nFormed in 2011\, the g
- roup has received international praise for its dark\, brooding\, gothic so
- ngwriting. Blood and Sun thematically wrestles with personal tribulations 
- and drive intertwined with metaphysical and pagan currents\, delivering so
- aring and haunting melodies extolling the heroism and tragedy of life\, it
- s joyous excess and the vertigo of fate. \n\nAlthough the music has an anc
- ient sound\, and nostalgia for the arcane\, the band does not align itself
-  with hateful rhetoric or ideologues and is not political in nature. Blood
-  and Sun hopes for a world that is empowering to all of its listeners. We 
- strive for a re-sacralization of the world that adds to the mystery and aw
- e in life: A world of meaning and purpose felt and shared. \n\nThis tour w
- elcomes “Aion’s Light”\, Blood and Sun’s third full-length album\,
-  bringing Luke’s vision of American neofolk back to its rawest foundatio
- ns while pushing further into the borderlands between song\, spell\, and m
- emory. \n\nThe album was recorded entirely on the same Tascam 414 four-tra
- ck cassette portastudio used for Blood and Sun’s earliest demo. Songs we
- re written and tracked in the order they appear\, effects were committed t
- o tape\, and each bounced-down instrument narrowed the path ahead. Every d
- ecision carried weight\; raw instinct became part of the final form. \n\nM
- usically\, “Aion’s Light” stands somewhere between 70s folk songcraf
- t\, underground black metal spirit\, and the eerie atmospheres of B-movie 
- horror soundtracks. Echoes of Scott Walker\, Of the Wand and the Moon\, Wo
- ven Hand\, Swans\, Dave Bixby\, Exuma\, Leonard Cohen\, and Storm can be f
- elt throughout. Guitar chords are hammered into place as a foundation for 
- bass\, keyboards\, percussion\, and voice\; sparse arrangements gather wei
- ght through repetition\, atmosphere\, and the grain of the recording itsel
- f. \n\nFor this 2026 European tour Blood and Sun is Luke Tromiczak is join
- ed by long friends Erik Wivinus\, Liliian Liu\, and Sawyer Gebauer. \n\nTh
- e tour also celebrates the release of Temple Hymns Volume Two\, a collabor
- ative EP between Society of the Silver Cross and Blood and Sun. Recorded a
- t Temple of the Trees Studio in Seattle and Dusk Century. This ep was prod
- uced by Society of the Silver Cross.\n\n// \n\nSociety of the Silver Cross
-  are from Seattle\, Washington. Their music is dark\, slow\, and cinematic
- \, gothic and bombastic in equal measure. Rooted equally in the traditions
-  of India and the darker edges of American folk. Their chant-like vocals m
- ove between melody and ritual\,\n\nalongside 12-string acoustic guitar\, h
- armonium\, B3 organ\, Shahi Baaja\, rare synthesizers\, and tom-centric dr
- um patterns that anchor the whole thing in something primal. \n\nRolling S
- tone\, SPIN\, UNCUT\, Metal Injection\, and Brooklyn Vegan have all writte
- n about them. Bizarro.fm called them "one of the most exceptional bands in
-  the Gothic movement worldwide." The 405 called their debut "one of the ye
- ar's most unique and compelling debuts." Their 2024 album Festival of Invo
- cations explores life\, death\, and beauty. Their melodies\, as one critic
-  put it\, are an ode to hypnosis. \n\n//\n\nLinnea Hjertén is a Swedish a
- rtist and trained music producer celebrated for her deeply evocative blend
-  of Nordic Folk and Ritual ambient music. Her unique sound\, sometimes des
- cribed as a "psychoacoustic gateway to altered states of consciousness\," 
- weaves together traditional Swedish folk melodies\, wordless chants\, and 
- minimalist soundscapes to create a spiritual and haunting sonic experience
- . Linnea records and mixes all her material\, and the music channels the e
- thereal beauty of artists like Dead Can Dance and Forndom\, earning recogn
- ition for a profound musical maturity and intimate approach. Her music is 
- rooted in her own spiritual practices\, using sound as a grounding force a
- nd a manifestation of intent\n\nTickets: https://revolveroslo.ticketco.eve
- nts/no/nb/e/blood_and_sun__society_of_the_silver_cross__linnea_hjertn__rev
- olver\n
-LOCATION:Revolver
-SUMMARY:Batplanet Pres.: Blood and Sun // Society of the Silver Cross // Li
- nnea Hjertén // Revolver
-X-WR-CALNAME:oslogigguide
-X-WR-TIMEZONE:Europe/Oslo
-X-PUBLISHED-TTL:PT24H
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261112T063838Z
-UID:416739db-4776-4916-b428-f076490216e6
-DTSTART;TZID=Europe/Oslo:20261113T190000
-DTEND;TZID=Europe/Oslo:20261113T220000
-DESCRIPTION:Venue: BLÅ\nTags: ambient\, experimental\, jazz\n\nAna Roxanne
-  er født og oppvokst i Bay Area og er nå basert i New York City. Hun er 
- komponist og vokalist\, og har en personlig\, subtilt eksperimentell stil 
- som av Resident Advisor er blitt beskrevet som «innadvendt eufori» og av
-  Pitchfork som «ekstatisk».\nSenest kanaliserte Roxanne hjertesorg og so
- rg inn i Poem 1\, hennes andre album og hittil mest ufiltrerte musikalske 
- uttrykk. Albumet kombinerer nedtonet jazz\, minimalisme og vokalbaserte fo
- lkformer\, med en tydelig bevissthet rundt ambientmusikk. Det utspiller se
- g som en form for katarsis\, der håp finnes i pianoets subtilitet\, langs
- omhet og røykfylte melankoli\, i de sårbare vokalene og de distanserte\,
-  dronende synthesizerne.\n\nTickets: https://www.ticketmaster.no/event/765
- 778747\n
-LOCATION:BLÅ
-SUMMARY:Ana Roxanne (US/Kranky)
-X-WR-CALNAME:oslogigguide
-X-WR-TIMEZONE:Europe/Oslo
-X-PUBLISHED-TTL:PT24H
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261112T063838Z
-UID:be32e592-16de-40d1-bf9c-7ff67f987c9a
+DTSTAMP:20261202T081056Z
+UID:f8a02300-52f9-48a7-a2b0-91c172bf5529
 DTSTART;TZID=Europe/Oslo:20270115T190000
 DTEND;TZID=Europe/Oslo:20270115T235900
 DESCRIPTION:Venue: John Dee\nTags: psychedelicrock\, stonerrock\n\nI 2026 f
@@ -350,8 +138,8 @@ X-WR-TIMEZONE:Europe/Oslo
 X-PUBLISHED-TTL:PT24H
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261112T063838Z
-UID:d6e9ea23-e958-4de4-bdb2-40965fc13b64
+DTSTAMP:20261202T081056Z
+UID:0f585adc-a297-40c6-9eaf-f4fceff94c8c
 DTSTART;TZID=Europe/Oslo:20261212T200000
 DTEND;TZID=Europe/Oslo:20261212T230000
 DESCRIPTION:Venue: Parkteatret Scene\nTags: Dance/Elektronisk\, Club Dance\
@@ -364,8 +152,8 @@ X-WR-TIMEZONE:Europe/Oslo
 X-PUBLISHED-TTL:PT24H
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261112T063838Z
-UID:a0ceb5fa-14ef-45f0-88c2-0dc6feec5cd2
+DTSTAMP:20261202T081056Z
+UID:e8542e74-99c0-4346-84f3-79ffa06dff5c
 DTSTART;TZID=Europe/Oslo:20270324T190000
 DTEND;TZID=Europe/Oslo:20270324T235900
 DESCRIPTION:Venue: Sentrum Scene\nTags: darksynth\, synthwave\n\nCarpenter 
@@ -396,8 +184,8 @@ X-WR-TIMEZONE:Europe/Oslo
 X-PUBLISHED-TTL:PT24H
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261112T063838Z
-UID:8a536e7d-e9e7-43bc-af63-4d0cff401749
+DTSTAMP:20261202T081056Z
+UID:6bee3a61-1be0-4f7e-9a2b-e5ec23538818
 DTSTART;TZID=Europe/Oslo:20261205T190000
 DTEND;TZID=Europe/Oslo:20261205T230000
 DESCRIPTION:Venue: Revolver\nTags: stoner\, psych\, rock\n\nOslo-bandet Sun
@@ -431,109 +219,8 @@ X-WR-TIMEZONE:Europe/Oslo
 X-PUBLISHED-TTL:PT24H
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261112T063838Z
-UID:45909fa4-ab92-45a0-93b7-931f0660e0c3
-DTSTART;TZID=Europe/Oslo:20261112T200000
-DTEND;TZID=Europe/Oslo:20261112T230000
-DESCRIPTION:Venue: KAFÉ HÆRVERK\nTags: Ambient\, Impro\, experimental\n\n
- Rural Tapes (solo)\n\n"I forbindelse med utgivelsen av «Alien Territories
-  Vol. 2» legger Arne Kjelsrud Mathisen aka Rural Tapes ut på en soloturn
- é i Europa i høst. Til konserten på Kafè Hærverk 12. november tar Kje
- lsrud Mathisen med seg tapemaskiner\, diktafoner og synther og gjør et im
- provisert sett av mer eksperimentell\, ambient og dronete karakter.\n\nRur
- al Tapes har gitt ut musikken sin på britiske Clay Pipe og svenske Smuggl
- er\, og har høstet stor anerkjennelse for sine 7 utgivelser. I kassettser
- ien «Alien Territories» utforsker han nye lydlandskap og presenterer ver
- k preget av tekstur og en nesten taktil lydkvalitet\, med referanser til e
- ksperimentelle pionerer som Terry Riley\, Brian Eno og Robert Fripp.\n\nAr
- ne Kjelsrud Mathisens karriere strekker seg over to tiår og som produsen
- t og utøvende musiker har han medvirket på over 80 utgivelser\, i tilleg
- g til å komponere musikk for blant annet butoh\, teater og danseforestill
- inger"\n\n\n\nOPPMERKSOMHET FOR RURAL TAPES\n\n \n\n“A level of its 
- very own”\n\nMOJO \n\n\n\n"A masterclass in eclecticism"\n\nShindig Mag
- azine\n\n \n\n"Rural Tapes delights in the unexpected. At every tur
- n\, you encounter something new\, something to be marvelled over. Kjels
- rud Mathisen has said he wants this music to stand the test of time.
-  It will."\n\nThe Independent\n\n\n\n"No-one`s cramping this Norwegian pro
- ducer`s styles."\n\n\nUncut\n\n \n\n“A dreamy self-titled debut full 
- of broad soundscapes... The sort of soundtrack you might expect from 
- a dream sequence in a 1970s film."\n\nGQ Magazine\n\n \n\n“From the 
- first notes of this debut album from respected Norwegian producer Arn
- e Kjelsrud Mathisen\, you know you’re in for a treat.”\n\nElectro
- nic Sound\nDører: 20:00\nKonsertstart: 21:00\nInngang: 250.-+avgift \nID:
-  20\n\nTickets: https://tikkio.com/events/66655\n
-LOCATION:KAFÉ HÆRVERK
-SUMMARY:Rural Tapes(solo)// Kafé Hærverk 
-X-WR-CALNAME:oslogigguide
-X-WR-TIMEZONE:Europe/Oslo
-X-PUBLISHED-TTL:PT24H
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261112T063838Z
-UID:576dd6fd-79cf-40a9-9261-ae2a814b2545
-DTSTART;TZID=Europe/Oslo:20261121T200000
-DTEND;TZID=Europe/Oslo:20261121T230000
-DESCRIPTION:Venue: KAFÉ HÆRVERK\nTags: film\, experimental\, kunst\n\nNo 
- Escape Presents: Voice for Change - Vol. 2\n21 November 2026\nAn evening o
- f music\, art and film exploring solidarity and social change.\nPROGRAMME\
- n20:00 · Doors open\n20:30 · Short films by Oslo Fotokunstskole students
- \n21:30 · Live concert: Sturle Dagsland (NO)\nCollage exhibition: Collage
- s for Justice by Olga Borkowska (NO/PL)\nTICKETS\nRegular: 200 NOK\nStuden
- t: 100 NOK\nAge limit: 20+\nFully funded through support from Oslo kommune
- .\nVisual design: Aleksandra Misztur\n------------------------------------
- ---------------------------\nLIVE: STURLE DAGSLAND (NO)\nSturle Dagsland i
- s an acclaimed\, genre-defying Norwegian artist whose wild and unique perf
- ormances take audiences on an intense\, adventurous journey. Together with
-  his brother Sjur\, he has toured festivals around the world\, from Shangh
- ai to New York.\nTheir music combines extraordinary vocals\, experimental 
- folk\, avant-garde pop and immersive electronic soundscapes. Moving betwee
- n ethereal beauty and raw\, explosive energy\, their performances challeng
- e musical conventions and invite you to lose yourself in sound. Expect the
-  unexpected.\n“Indescribable!” — VICE\n“Extraordinary!” — The 
- Independent\n“Unlike anything I have ever seen!” — The Quietus\nLive
-  performances:\nhttps://www.youtube.com/watch?v=lJnt6_LChf4\nhttps://www.y
- outube.com/watch?v=fOkKVQrVMvk\nMusic video:\nhttps://www.youtube.com/watc
- h?v=YlxNw0tkVcg\n---------------------------------------------------------
- ------\nEXHIBITION: COLLAGES FOR JUSTICE\nOlga Borkowska (NO/PL)\nVisual a
- rtist Olga Borkowska presents a series of politically charged collages exa
- mining contemporary society through a feminist and activist lens. Her work
-  addresses human rights\, gender equality and resistance to war.\nCombinin
- g archival materials\, text\, photography and graphic design\, Borkowska c
- reates layered compositions that serve as both artistic testimony and form
- s of protest. Drawing on personal experience and wider political realities
- \, her collages highlight the struggles of women\, LGBTQ+ people and margi
- nalized communities confronting nationalism\, militarization and social in
- justice.\n---------------------------------------------------------------\
- nSHORT FILM SCREENING: OSLO FOTOKUNSTSKOLE STUDENTS\nA selection of short 
- films by students of Oslo Fotokunstskole\, showcasing emerging voices and 
- individual perspectives through moving images.\nFeaturing films by:\nCarl 
- Astrup\nKristine Hartgen\nNazli Deniz Sevnic\nSimen Trippestad\nStein Stø
- len Bjerkaker\nTormod Viken\nJoanna Olichwer\n\nTickets: https://tikkio.co
- m/events/66917\n
-LOCATION:KAFÉ HÆRVERK
-SUMMARY:Concert: Sturle Dagsland (NO) · Exhibition: Olga Borkowska · Movi
- es: Oslo Fotokunstskole students
-X-WR-CALNAME:oslogigguide
-X-WR-TIMEZONE:Europe/Oslo
-X-PUBLISHED-TTL:PT24H
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261112T063838Z
-UID:43eced21-17b7-4de9-b8ff-e68da312be46
-DTSTART;TZID=Europe/Oslo:20261128T200000
-DTEND;TZID=Europe/Oslo:20261128T230000
-DESCRIPTION:Venue: Revolver\nTags: hard\, rock\, dark\n\nKommer\n\nTickets:
-  https://revolveroslo.ticketco.events/no/nb/e/moowraith__to_the_woods_albu
- m_release__revolver\n
-LOCATION:Revolver
-SUMMARY:MOONWRAITH - "To The Woods" album release  // Revolver
-X-WR-CALNAME:oslogigguide
-X-WR-TIMEZONE:Europe/Oslo
-X-PUBLISHED-TTL:PT24H
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261112T063838Z
-UID:9cd88a7c-65e4-479d-83e7-7eb375220440
+DTSTAMP:20261202T081056Z
+UID:42ffbced-eb90-43fd-ac68-a7d4ad72f60c
 DTSTART;TZID=Europe/Oslo:20270522T190000
 DTEND;TZID=Europe/Oslo:20270522T230000
 DESCRIPTION:Venue: BLÅ\nTags: slowcore\, rock\, indie\n\nCodeine til Norge
@@ -559,8 +246,8 @@ X-WR-TIMEZONE:Europe/Oslo
 X-PUBLISHED-TTL:PT24H
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261112T063838Z
-UID:46d99f7f-06aa-4825-b208-7e8aaa5bb3ec
+DTSTAMP:20261202T081056Z
+UID:56574e17-d7af-47a0-91f6-c2f659c189f2
 DTSTART;TZID=Europe/Oslo:20270227T200000
 DTEND;TZID=Europe/Oslo:20270227T230000
 DESCRIPTION:Venue: Vaterland\nTags: Progressive\, Rock\, Shoegaze\n\nEtter 
@@ -588,8 +275,8 @@ X-WR-TIMEZONE:Europe/Oslo
 X-PUBLISHED-TTL:PT24H
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261112T063838Z
-UID:e0d2d77d-9756-4ee7-9fe1-a6d13d4892e6
+DTSTAMP:20261202T081056Z
+UID:c7eed7db-24fc-4851-87e2-710333be875c
 DTSTART;TZID=Europe/Oslo:20270220T190000
 DTEND;TZID=Europe/Oslo:20270221T000000
 DESCRIPTION:Venue: Mir\nTags: Eksperimentelt\, Elektronisk-Goth-Pop-Dark-Va
@@ -653,8 +340,8 @@ X-WR-TIMEZONE:Europe/Oslo
 X-PUBLISHED-TTL:PT24H
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261112T063838Z
-UID:5b4e85b7-077a-43d8-8182-6e60d4db3e50
+DTSTAMP:20261202T081056Z
+UID:898d8d88-1040-4675-a213-2494c3f57008
 DTSTART;TZID=Europe/Oslo:20270306T200000
 DTEND;TZID=Europe/Oslo:20270306T230000
 DESCRIPTION:Venue: Vaterland\nTags: Newwave\, punkrock\, metal\n\nHelvetes 
@@ -697,8 +384,8 @@ X-WR-TIMEZONE:Europe/Oslo
 X-PUBLISHED-TTL:PT24H
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261112T063838Z
-UID:8250433a-880c-4497-bc46-bad40b56c021
+DTSTAMP:20261202T081056Z
+UID:cd0a601d-b1d6-4376-a16a-7c9c09cd013d
 DTSTART;TZID=Europe/Oslo:20270306T200000
 DTEND;TZID=Europe/Oslo:20270306T230000
 DESCRIPTION:Venue: Revolver\nTags: shoegaze\, darkgaze\n\n\n19. februar sli
@@ -739,8 +426,8 @@ X-WR-TIMEZONE:Europe/Oslo
 X-PUBLISHED-TTL:PT24H
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261112T063838Z
-UID:71e209fd-fb74-4b37-9bb3-1a1b14021706
+DTSTAMP:20261202T081056Z
+UID:6c4880c4-7721-4b72-a057-2d3563964c80
 DTSTART;TZID=Europe/Oslo:20270408T190000
 DTEND;TZID=Europe/Oslo:20270408T220000
 DESCRIPTION:Venue: Parkteatret Scene\nTags: Rock\, Pop\n\n\n\nTickets: http
@@ -752,8 +439,8 @@ X-WR-TIMEZONE:Europe/Oslo
 X-PUBLISHED-TTL:PT24H
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261112T063838Z
-UID:dfa9eea0-7390-4cb7-a338-d03956ade50a
+DTSTAMP:20261202T081056Z
+UID:1d251ee6-ede5-4156-b3fe-b2fdf7b90e6c
 DTSTART;TZID=Europe/Oslo:20270502T200000
 DTEND;TZID=Europe/Oslo:20270502T230000
 DESCRIPTION:Venue: Revolver\nTags: punk\, garage\n\n“When I finally got t
@@ -777,6 +464,51 @@ DESCRIPTION:Venue: Revolver\nTags: punk\, garage\n\n“When I finally got t
  n
 LOCATION:Revolver
 SUMMARY:Shonen Knife (jp)
+X-WR-CALNAME:oslogigguide
+X-WR-TIMEZONE:Europe/Oslo
+X-PUBLISHED-TTL:PT24H
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261202T081056Z
+UID:590d7426-40b7-4771-8d78-33c42c80429f
+DTSTART;TZID=Europe/Oslo:20270416T200000
+DTEND;TZID=Europe/Oslo:20270416T230000
+DESCRIPTION:Venue: Revolver\nTags: folk\, rock\, metal\n\nGangar - Ny norsk
+  folkrock!\n\nEr du klar for en fest man ikke skulle tro var mulig? Folkro
+ ckbandet Gangar har kommet som en komet i musikkverdenen med sine gnistren
+ de liveshow\, og har spredt sin grensesprengende versjon av Norges tradisj
+ onsmusikk til begeistrede publikummere verden rundt.\n\n“Fint\, tøft og
+  morsomt\, Gangar er alt. Hvis du ikke blir glad av Gangar er du faenmeg s
+ ur!” - Sier Tuva Syvertsen om bandet og musikken.\n\nGangar finner inspi
+ rasjon hos legender innenfor rock og metal som AC/DC og Meshuggah\, men og
+ så på historiske voksrullopptak av norsk folkemusikk funnet i arkivene. 
+ Med sitt nye og unike lydbilde gjør Gangar kulturarven tilgjengelig og mo
+ rro for et allment publikum uten å inngå kompromisser ovenfor tradisjone
+ n\, og setter i gang en skikkelig fest i samme slengen.\n\n“Kvar generas
+ jon må ha sitt folkrockband. Med Gangar er stafettpinnen teken og framtid
+ a sikra.” - Odd Nordstoga\n\nSelv om bandmedlemmene kommer fra vidt fors
+ kjellige bakgrunner som folkemusikk\, metal\, jazz og rock\, har de en vik
+ tig ting til felles\, nemlig respekt og kjærlighet til sine musikktradisj
+ oner. Alt dette tas med inn i musikken til Gangar. Tradisjonsrike melodier
+ \, tunge riff\, virtuose soloer\, publikumsinteraksjon\,\n\nheadbanging\, 
+ halling\, og kanskje til og med en brennende fele. Alt dette kan forventes
+  når Gangar inntar scenen\, men viktigst er den enorme spillegleden som G
+ angar sprer til publikummene sine.\n\n“Folkrockens fremtid har Gangar bl
+ itt kalt. Konserten på Blå gjorde lite for å endre det inntrykket. Kvin
+ tetten fra Oslo skapte fest fra første hardslått-strofe.” - Aslaug Ole
+ tte Klausen\, [folkemusikk.no](http://folkemusikk.no) 2023.\n\nSiden 2021 
+ har Gangar spilt over 100 konserter for publikummere i 14 forskjellige lan
+ d\, inkludert USA og Australia. De har opptrådt på anerkjente festivaler
+  som Sziget Festival i Budapest\, Malakoff Rockefestival\, Rudolstadt Fest
+ ival i Tyskland\, Folk Alliance International i USA\, Port Fairy Folk Fest
+ ival i Australia og mange flere. Gangar ga ut sin debut-EP Tre Danser i 20
+ 22\, og i 2023 slapp Gangar debutalbumet sitt Stubb på Heilo Records/Grap
+ pa musikkforlag. Gangars andre plate\, Dreng\, ble gitt ut april 2026\, me
+ d gjesteinnslag fra blant annet Tuva Syvertsen\, Bare Egil\, og Karl Segle
+ m.\n\nTickets: https://revolveroslo.ticketco.events/no/nb/e/gangar__revolv
+ er\n
+LOCATION:Revolver
+SUMMARY:Gangar 
 X-WR-CALNAME:oslogigguide
 X-WR-TIMEZONE:Europe/Oslo
 X-PUBLISHED-TTL:PT24H
