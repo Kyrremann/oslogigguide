@@ -3,8 +3,8 @@ VERSION:2.0
 PRODID:icalendar-ruby
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
-DTSTAMP:20261202T081056Z
-UID:3c347566-42d6-4da1-9d0e-661ce1e12a38
+DTSTAMP:20261207T161436Z
+UID:6d41f6c3-8850-4b9a-877d-289c58328cc6
 DTSTART;TZID=Europe/Oslo:20270209T190000
 DTEND;TZID=Europe/Oslo:20270209T235900
 DESCRIPTION:Venue: Rockefeller\nTags: stonermetal\, psychedelicrock\, prog\
@@ -34,8 +34,8 @@ X-WR-TIMEZONE:Europe/Oslo
 X-PUBLISHED-TTL:PT24H
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261202T081056Z
-UID:9b316e53-50c9-41f6-9aaf-fc9fa8f7ba77
+DTSTAMP:20261207T161436Z
+UID:e5855f04-2e2c-405d-a92a-51d115d5100c
 DTSTART;TZID=Europe/Oslo:20261217T190000
 DTEND;TZID=Europe/Oslo:20261217T220000
 DESCRIPTION:Venue: Parkteatret Scene\nTags: Metall\, Heavy Metal\n\n\n\nTic
@@ -47,8 +47,8 @@ X-WR-TIMEZONE:Europe/Oslo
 X-PUBLISHED-TTL:PT24H
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261202T081056Z
-UID:593dd768-08be-490e-9628-c0f7c0ec919e
+DTSTAMP:20261207T161436Z
+UID:67622fb6-e37a-4ac7-9d86-f5d5cb479eb4
 DTSTART;TZID=Europe/Oslo:20261216T200000
 DTEND;TZID=Europe/Oslo:20261216T230000
 DESCRIPTION:Venue: Vaterland\nTags: Postrock\, Rock\, Metal\n\nDe Sveitsisk
@@ -83,8 +83,8 @@ X-WR-TIMEZONE:Europe/Oslo
 X-PUBLISHED-TTL:PT24H
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261202T081056Z
-UID:f8a02300-52f9-48a7-a2b0-91c172bf5529
+DTSTAMP:20261207T161436Z
+UID:e4cdfa80-4e3c-4bf1-a3a9-66507dad2b57
 DTSTART;TZID=Europe/Oslo:20270115T190000
 DTEND;TZID=Europe/Oslo:20270115T235900
 DESCRIPTION:Venue: John Dee\nTags: psychedelicrock\, stonerrock\n\nI 2026 f
@@ -138,8 +138,8 @@ X-WR-TIMEZONE:Europe/Oslo
 X-PUBLISHED-TTL:PT24H
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261202T081056Z
-UID:0f585adc-a297-40c6-9eaf-f4fceff94c8c
+DTSTAMP:20261207T161436Z
+UID:9f46f466-a920-41d8-9fc6-631965648203
 DTSTART;TZID=Europe/Oslo:20261212T200000
 DTEND;TZID=Europe/Oslo:20261212T230000
 DESCRIPTION:Venue: Parkteatret Scene\nTags: Dance/Elektronisk\, Club Dance\
@@ -152,8 +152,8 @@ X-WR-TIMEZONE:Europe/Oslo
 X-PUBLISHED-TTL:PT24H
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261202T081056Z
-UID:e8542e74-99c0-4346-84f3-79ffa06dff5c
+DTSTAMP:20261207T161436Z
+UID:2721a4a4-d110-4e2c-8c5a-839bc89fb085
 DTSTART;TZID=Europe/Oslo:20270324T190000
 DTEND;TZID=Europe/Oslo:20270324T235900
 DESCRIPTION:Venue: Sentrum Scene\nTags: darksynth\, synthwave\n\nCarpenter 
@@ -184,43 +184,8 @@ X-WR-TIMEZONE:Europe/Oslo
 X-PUBLISHED-TTL:PT24H
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261202T081056Z
-UID:6bee3a61-1be0-4f7e-9a2b-e5ec23538818
-DTSTART;TZID=Europe/Oslo:20261205T190000
-DTEND;TZID=Europe/Oslo:20261205T230000
-DESCRIPTION:Venue: Revolver\nTags: stoner\, psych\, rock\n\nOslo-bandet Sun
- face er tilbake med sitt andre album\, Cloud Castles.\n\nSiden debuten Obs
- ervatory i 2016\, har bandet utforsket rommet mellom tunge riff\, atmosfæ
- riske melodier og rytmer hentet fra ulike perkusjonstradisjoner. Resultate
- t har blitt et uttrykk som beveger seg et sted mellom stoner\, psych og ri
- tuell groove. Sunface fortsetter ferden hvor miksen av tung gitar\, driven
- de bass og perkusjon smelter sammen i åpne landskap.\n\nSunface er:\n\nJo
- n Haugnes Karlsen\n\nEspen Nesset (Lonely Kamel)\n\nBård Linga (Bokassa)\
- n\n//\n\nOslo-based mushroom rockers Steinsopp bring their own unique blen
- d of groovy\, chaotic spaced out sabbath-worshipping stoner riff galore on
-  behalf of the interdimensional mushroom society. \n\nIn addition to keepi
- ng the same ol' slow motion blues jam rolling since 2011\, they have relea
- sed two full albums\, a split with Tempelheks and a more or less serious c
- ompilation of lo-fi improvisations.\n\nAfter a period of technical mainten
- ance\, the Steinsopp fungal vessel is currently all crewed up\, including 
- a new-ish vocalist\, more than ready for new audio-explorative missions be
- yond the event horizon.\n\nThe band released the session-album "Goloka Ses
- sions" last year - another DIY-monstrosity from the deep forests east of O
- slo.\n\n//\n\nKopaal er en Oslo-basert tungrock-duo som borrer seg dypt ne
- d i den dronete\, seige fuzzen. Et organisk\, massivt lydbilde krydret med
-  psykedeliske effekter er selve kjernen i uttrykket\, der alt overflødig 
- skrelles bort — tilbake står kun et ruvende driv av mektige trommer og 
- tung\, hypnotisk bass.\n\nTickets: https://revolveroslo.ticketco.events/no
- /nb/e/sunface__steinsopp__kopaal__revovler\n
-LOCATION:Revolver
-SUMMARY:Sunface // Steinsopp // Kopaal
-X-WR-CALNAME:oslogigguide
-X-WR-TIMEZONE:Europe/Oslo
-X-PUBLISHED-TTL:PT24H
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261202T081056Z
-UID:42ffbced-eb90-43fd-ac68-a7d4ad72f60c
+DTSTAMP:20261207T161436Z
+UID:072d0dd4-048e-49a4-87c9-f823a98e062e
 DTSTART;TZID=Europe/Oslo:20270522T190000
 DTEND;TZID=Europe/Oslo:20270522T230000
 DESCRIPTION:Venue: BLÅ\nTags: slowcore\, rock\, indie\n\nCodeine til Norge
@@ -246,8 +211,8 @@ X-WR-TIMEZONE:Europe/Oslo
 X-PUBLISHED-TTL:PT24H
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261202T081056Z
-UID:56574e17-d7af-47a0-91f6-c2f659c189f2
+DTSTAMP:20261207T161436Z
+UID:0733900f-8d01-4a7a-8e49-93b079a628e9
 DTSTART;TZID=Europe/Oslo:20270227T200000
 DTEND;TZID=Europe/Oslo:20270227T230000
 DESCRIPTION:Venue: Vaterland\nTags: Progressive\, Rock\, Shoegaze\n\nEtter 
@@ -275,8 +240,8 @@ X-WR-TIMEZONE:Europe/Oslo
 X-PUBLISHED-TTL:PT24H
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261202T081056Z
-UID:c7eed7db-24fc-4851-87e2-710333be875c
+DTSTAMP:20261207T161436Z
+UID:0ea878d0-a8c9-41d2-b0a6-89b2e9d7c3c3
 DTSTART;TZID=Europe/Oslo:20270220T190000
 DTEND;TZID=Europe/Oslo:20270221T000000
 DESCRIPTION:Venue: Mir\nTags: Eksperimentelt\, Elektronisk-Goth-Pop-Dark-Va
@@ -340,8 +305,8 @@ X-WR-TIMEZONE:Europe/Oslo
 X-PUBLISHED-TTL:PT24H
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261202T081056Z
-UID:898d8d88-1040-4675-a213-2494c3f57008
+DTSTAMP:20261207T161436Z
+UID:af6d7c0b-5494-4a21-b4bb-db110285d7be
 DTSTART;TZID=Europe/Oslo:20270306T200000
 DTEND;TZID=Europe/Oslo:20270306T230000
 DESCRIPTION:Venue: Vaterland\nTags: Newwave\, punkrock\, metal\n\nHelvetes 
@@ -384,8 +349,8 @@ X-WR-TIMEZONE:Europe/Oslo
 X-PUBLISHED-TTL:PT24H
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261202T081056Z
-UID:cd0a601d-b1d6-4376-a16a-7c9c09cd013d
+DTSTAMP:20261207T161436Z
+UID:4b82d114-d7cc-4133-8cdb-6a0a1b536a8b
 DTSTART;TZID=Europe/Oslo:20270306T200000
 DTEND;TZID=Europe/Oslo:20270306T230000
 DESCRIPTION:Venue: Revolver\nTags: shoegaze\, darkgaze\n\n\n19. februar sli
@@ -426,8 +391,8 @@ X-WR-TIMEZONE:Europe/Oslo
 X-PUBLISHED-TTL:PT24H
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261202T081056Z
-UID:6c4880c4-7721-4b72-a057-2d3563964c80
+DTSTAMP:20261207T161436Z
+UID:f7fe2405-cb48-447e-8771-607f8358daad
 DTSTART;TZID=Europe/Oslo:20270408T190000
 DTEND;TZID=Europe/Oslo:20270408T220000
 DESCRIPTION:Venue: Parkteatret Scene\nTags: Rock\, Pop\n\n\n\nTickets: http
@@ -439,8 +404,8 @@ X-WR-TIMEZONE:Europe/Oslo
 X-PUBLISHED-TTL:PT24H
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261202T081056Z
-UID:1d251ee6-ede5-4156-b3fe-b2fdf7b90e6c
+DTSTAMP:20261207T161436Z
+UID:3d21834f-ddfd-4372-8363-b25e64c4c843
 DTSTART;TZID=Europe/Oslo:20270502T200000
 DTEND;TZID=Europe/Oslo:20270502T230000
 DESCRIPTION:Venue: Revolver\nTags: punk\, garage\n\n“When I finally got t
@@ -469,8 +434,8 @@ X-WR-TIMEZONE:Europe/Oslo
 X-PUBLISHED-TTL:PT24H
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261202T081056Z
-UID:590d7426-40b7-4771-8d78-33c42c80429f
+DTSTAMP:20261207T161436Z
+UID:fb7cd402-bbf2-4a2e-b299-3012b55f9f64
 DTSTART;TZID=Europe/Oslo:20270416T200000
 DTEND;TZID=Europe/Oslo:20270416T230000
 DESCRIPTION:Venue: Revolver\nTags: folk\, rock\, metal\n\nGangar - Ny norsk
@@ -509,6 +474,28 @@ DESCRIPTION:Venue: Revolver\nTags: folk\, rock\, metal\n\nGangar - Ny norsk
  er\n
 LOCATION:Revolver
 SUMMARY:Gangar 
+X-WR-CALNAME:oslogigguide
+X-WR-TIMEZONE:Europe/Oslo
+X-PUBLISHED-TTL:PT24H
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261207T161436Z
+UID:271cdb21-32b0-4807-96a4-30bb734033d9
+DTSTART;TZID=Europe/Oslo:20270227T200000
+DTEND;TZID=Europe/Oslo:20270227T230000
+DESCRIPTION:Venue: Revolver\nTags: post-punk\, grunge\, shoegaze\n\nDet nye
+  Oslo-baserte rockebandet Bleach Girls har omsider booket kjellern på Rev
+ olver\, og inviterer herved på feiring av plateslipp med release/debutkon
+ sert. Bandet ble til i 2025 og har siden brukt tiden på å skrive og prod
+ usere sitt første fullengdealbum\, «Scandinavian Sleeping and Living»\,
+  en slags idé om den skandinaviske drømmen om livet..? Plata står i hve
+ rt fall ferdig\, hvor musikken henter det beste fra post-punk\, grunge og 
+ indie-rock med tighte\, repeterende basslinjer\, heftig drive og en dose G
+ AZE. Resultatet kan høres på Revolver lørdag 27 februar\, hvor plata sp
+ illes live i sin helhet.\n\nTickets: https://revolveroslo.ticketco.events/
+ no/nb/e/bleach_girls__revolver\n
+LOCATION:Revolver
+SUMMARY:Bleach Girls 
 X-WR-CALNAME:oslogigguide
 X-WR-TIMEZONE:Europe/Oslo
 X-PUBLISHED-TTL:PT24H
