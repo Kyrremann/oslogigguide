@@ -3,8 +3,8 @@ VERSION:2.0
 PRODID:icalendar-ruby
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
-DTSTAMP:20261207T161436Z
-UID:6d41f6c3-8850-4b9a-877d-289c58328cc6
+DTSTAMP:20261212T200934Z
+UID:c85abc55-88a6-49f3-b33b-24b997958ef0
 DTSTART;TZID=Europe/Oslo:20270209T190000
 DTEND;TZID=Europe/Oslo:20270209T235900
 DESCRIPTION:Venue: Rockefeller\nTags: stonermetal\, psychedelicrock\, prog\
@@ -34,8 +34,8 @@ X-WR-TIMEZONE:Europe/Oslo
 X-PUBLISHED-TTL:PT24H
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261207T161436Z
-UID:e5855f04-2e2c-405d-a92a-51d115d5100c
+DTSTAMP:20261212T200934Z
+UID:21f10116-f965-4054-9155-df40e47b13fa
 DTSTART;TZID=Europe/Oslo:20261217T190000
 DTEND;TZID=Europe/Oslo:20261217T220000
 DESCRIPTION:Venue: Parkteatret Scene\nTags: Metall\, Heavy Metal\n\n\n\nTic
@@ -47,8 +47,8 @@ X-WR-TIMEZONE:Europe/Oslo
 X-PUBLISHED-TTL:PT24H
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261207T161436Z
-UID:67622fb6-e37a-4ac7-9d86-f5d5cb479eb4
+DTSTAMP:20261212T200934Z
+UID:cb01f0f3-1317-4129-bb57-5ab5a2e29adf
 DTSTART;TZID=Europe/Oslo:20261216T200000
 DTEND;TZID=Europe/Oslo:20261216T230000
 DESCRIPTION:Venue: Vaterland\nTags: Postrock\, Rock\, Metal\n\nDe Sveitsisk
@@ -83,8 +83,8 @@ X-WR-TIMEZONE:Europe/Oslo
 X-PUBLISHED-TTL:PT24H
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261207T161436Z
-UID:e4cdfa80-4e3c-4bf1-a3a9-66507dad2b57
+DTSTAMP:20261212T200934Z
+UID:e6da405a-4ea8-4265-8842-2a88f124dec0
 DTSTART;TZID=Europe/Oslo:20270115T190000
 DTEND;TZID=Europe/Oslo:20270115T235900
 DESCRIPTION:Venue: John Dee\nTags: psychedelicrock\, stonerrock\n\nI 2026 f
@@ -122,15 +122,23 @@ DESCRIPTION:Venue: John Dee\nTags: psychedelicrock\, stonerrock\n\nI 2026 f
  ns leadgitarist og til sammen utgjør alle disse sideprosjektene en svært
   eklektisk miks som både viser musikernes allsidighet og som også hinter
   til hvor Kanaan-inspirasjonen hentes fra. \n\n*Kanaan* slippes på Jansen
-  Records 16. oktober.\n\n--\n\nBill. kr. 310\,- + bill.avg.\n\n18 års ald
- ersgrense med legitimasjonsplikt. Ingen vergeordning. Gyldig legitimasjon 
- er fysisk nasjonalt ID-kort\, pass\, fysisk førerkort eller bankkort med 
- bilde. Digital legitimasjon (digitalt førerkort eller Bank-ID) eller bild
- e av legitimasjon er ikke gyldig legitimasjon.\n\nArrangementet har ståpl
- asser.\n\nDørene åpner kl. 19.00. Arrangementet starter ca. 1 time etter
-  dørene åpner. NB! Det anbefales å komme i god tid før arrangementet s
- tarter da det kan bli kø.\n\nTickets: https://www.ticketmaster.no/event/1
- 415369907\n
+  Records 16. oktober.\n\n**+ support: Henchlock**\n\nDet oslobaserte psych
+ bandet Henchlock har nå sluppet sitt selvtitulerte debutalbum på Vinter 
+ Records. Bandet pulserer mellom psych\, kraut- og jazzrock\, og denne ekle
+ ktiske skiva er spilt inn av bandet selv i ekte DIY-ånd\, med gitarist As
+ k bak spakene. Selv om bandet er ferskt\, så er medlemmene bak etablerte 
+ musikere med en helt åpenbar teft. De fire medlemmene har tidligere vært
+  å se i band som Daufødt\, Glassmanet og Benji &amp\; Banden. Henchlock 
+ har spilt by:Larm og en rekke supportjobber og var på plakaten for Høsts
+ abbat tidligere i år.\n\n--\n\nBill. kr. 310\,- + bill.avg.\n\n18 års al
+ dersgrense med legitimasjonsplikt. Ingen vergeordning. Gyldig legitimasjon
+  er fysisk nasjonalt ID-kort\, pass\, fysisk førerkort eller bankkort med
+  bilde. Digital legitimasjon (digitalt førerkort eller Bank-ID) eller bil
+ de av legitimasjon er ikke gyldig legitimasjon.\n\nArrangementet har ståp
+ lasser.\n\nDørene åpner kl. 19.00. Arrangementet starter ca. 1 time ette
+ r dørene åpner. NB! Det anbefales å komme i god tid før arrangementet 
+ starter da det kan bli kø.\n\nTickets: https://www.ticketmaster.no/event/
+ 1415369907\n
 LOCATION:John Dee
 SUMMARY:Kanaan
 X-WR-CALNAME:oslogigguide
@@ -138,8 +146,8 @@ X-WR-TIMEZONE:Europe/Oslo
 X-PUBLISHED-TTL:PT24H
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261207T161436Z
-UID:9f46f466-a920-41d8-9fc6-631965648203
+DTSTAMP:20261212T200934Z
+UID:ccf96ea4-b2d1-4c81-908e-4b8d065f724f
 DTSTART;TZID=Europe/Oslo:20261212T200000
 DTEND;TZID=Europe/Oslo:20261212T230000
 DESCRIPTION:Venue: Parkteatret Scene\nTags: Dance/Elektronisk\, Club Dance\
@@ -152,8 +160,8 @@ X-WR-TIMEZONE:Europe/Oslo
 X-PUBLISHED-TTL:PT24H
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261207T161436Z
-UID:2721a4a4-d110-4e2c-8c5a-839bc89fb085
+DTSTAMP:20261212T200934Z
+UID:66a87639-94b4-4401-9728-9dde498eec34
 DTSTART;TZID=Europe/Oslo:20270324T190000
 DTEND;TZID=Europe/Oslo:20270324T235900
 DESCRIPTION:Venue: Sentrum Scene\nTags: darksynth\, synthwave\n\nCarpenter 
@@ -184,8 +192,8 @@ X-WR-TIMEZONE:Europe/Oslo
 X-PUBLISHED-TTL:PT24H
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261207T161436Z
-UID:072d0dd4-048e-49a4-87c9-f823a98e062e
+DTSTAMP:20261212T200934Z
+UID:39ea5f2a-4fcc-4587-a452-c5247e77cc3c
 DTSTART;TZID=Europe/Oslo:20270522T190000
 DTEND;TZID=Europe/Oslo:20270522T230000
 DESCRIPTION:Venue: BLÅ\nTags: slowcore\, rock\, indie\n\nCodeine til Norge
@@ -211,8 +219,8 @@ X-WR-TIMEZONE:Europe/Oslo
 X-PUBLISHED-TTL:PT24H
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261207T161436Z
-UID:0733900f-8d01-4a7a-8e49-93b079a628e9
+DTSTAMP:20261212T200934Z
+UID:459ac826-0604-40d8-8736-609207985a9b
 DTSTART;TZID=Europe/Oslo:20270227T200000
 DTEND;TZID=Europe/Oslo:20270227T230000
 DESCRIPTION:Venue: Vaterland\nTags: Progressive\, Rock\, Shoegaze\n\nEtter 
@@ -240,8 +248,8 @@ X-WR-TIMEZONE:Europe/Oslo
 X-PUBLISHED-TTL:PT24H
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261207T161436Z
-UID:0ea878d0-a8c9-41d2-b0a6-89b2e9d7c3c3
+DTSTAMP:20261212T200934Z
+UID:6ee45d03-1f70-41b6-8adc-3837405014cb
 DTSTART;TZID=Europe/Oslo:20270220T190000
 DTEND;TZID=Europe/Oslo:20270221T000000
 DESCRIPTION:Venue: Mir\nTags: Eksperimentelt\, Elektronisk-Goth-Pop-Dark-Va
@@ -305,8 +313,8 @@ X-WR-TIMEZONE:Europe/Oslo
 X-PUBLISHED-TTL:PT24H
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261207T161436Z
-UID:af6d7c0b-5494-4a21-b4bb-db110285d7be
+DTSTAMP:20261212T200934Z
+UID:94e8ee22-773f-4c67-b14e-a7df8315807a
 DTSTART;TZID=Europe/Oslo:20270306T200000
 DTEND;TZID=Europe/Oslo:20270306T230000
 DESCRIPTION:Venue: Vaterland\nTags: Newwave\, punkrock\, metal\n\nHelvetes 
@@ -349,8 +357,8 @@ X-WR-TIMEZONE:Europe/Oslo
 X-PUBLISHED-TTL:PT24H
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261207T161436Z
-UID:4b82d114-d7cc-4133-8cdb-6a0a1b536a8b
+DTSTAMP:20261212T200934Z
+UID:62dc60e1-5452-4270-abfb-5e8ad0d17fd7
 DTSTART;TZID=Europe/Oslo:20270306T200000
 DTEND;TZID=Europe/Oslo:20270306T230000
 DESCRIPTION:Venue: Revolver\nTags: shoegaze\, darkgaze\n\n\n19. februar sli
@@ -391,8 +399,8 @@ X-WR-TIMEZONE:Europe/Oslo
 X-PUBLISHED-TTL:PT24H
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261207T161436Z
-UID:f7fe2405-cb48-447e-8771-607f8358daad
+DTSTAMP:20261212T200934Z
+UID:baf35f8a-af7f-4bf8-a240-15f2d20e81b3
 DTSTART;TZID=Europe/Oslo:20270408T190000
 DTEND;TZID=Europe/Oslo:20270408T220000
 DESCRIPTION:Venue: Parkteatret Scene\nTags: Rock\, Pop\n\n\n\nTickets: http
@@ -404,8 +412,8 @@ X-WR-TIMEZONE:Europe/Oslo
 X-PUBLISHED-TTL:PT24H
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261207T161436Z
-UID:3d21834f-ddfd-4372-8363-b25e64c4c843
+DTSTAMP:20261212T200934Z
+UID:1d2ae13a-3018-4f98-b93d-b46159a1420d
 DTSTART;TZID=Europe/Oslo:20270502T200000
 DTEND;TZID=Europe/Oslo:20270502T230000
 DESCRIPTION:Venue: Revolver\nTags: punk\, garage\n\n“When I finally got t
@@ -434,53 +442,8 @@ X-WR-TIMEZONE:Europe/Oslo
 X-PUBLISHED-TTL:PT24H
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261207T161436Z
-UID:fb7cd402-bbf2-4a2e-b299-3012b55f9f64
-DTSTART;TZID=Europe/Oslo:20270416T200000
-DTEND;TZID=Europe/Oslo:20270416T230000
-DESCRIPTION:Venue: Revolver\nTags: folk\, rock\, metal\n\nGangar - Ny norsk
-  folkrock!\n\nEr du klar for en fest man ikke skulle tro var mulig? Folkro
- ckbandet Gangar har kommet som en komet i musikkverdenen med sine gnistren
- de liveshow\, og har spredt sin grensesprengende versjon av Norges tradisj
- onsmusikk til begeistrede publikummere verden rundt.\n\n“Fint\, tøft og
-  morsomt\, Gangar er alt. Hvis du ikke blir glad av Gangar er du faenmeg s
- ur!” - Sier Tuva Syvertsen om bandet og musikken.\n\nGangar finner inspi
- rasjon hos legender innenfor rock og metal som AC/DC og Meshuggah\, men og
- så på historiske voksrullopptak av norsk folkemusikk funnet i arkivene. 
- Med sitt nye og unike lydbilde gjør Gangar kulturarven tilgjengelig og mo
- rro for et allment publikum uten å inngå kompromisser ovenfor tradisjone
- n\, og setter i gang en skikkelig fest i samme slengen.\n\n“Kvar generas
- jon må ha sitt folkrockband. Med Gangar er stafettpinnen teken og framtid
- a sikra.” - Odd Nordstoga\n\nSelv om bandmedlemmene kommer fra vidt fors
- kjellige bakgrunner som folkemusikk\, metal\, jazz og rock\, har de en vik
- tig ting til felles\, nemlig respekt og kjærlighet til sine musikktradisj
- oner. Alt dette tas med inn i musikken til Gangar. Tradisjonsrike melodier
- \, tunge riff\, virtuose soloer\, publikumsinteraksjon\,\n\nheadbanging\, 
- halling\, og kanskje til og med en brennende fele. Alt dette kan forventes
-  når Gangar inntar scenen\, men viktigst er den enorme spillegleden som G
- angar sprer til publikummene sine.\n\n“Folkrockens fremtid har Gangar bl
- itt kalt. Konserten på Blå gjorde lite for å endre det inntrykket. Kvin
- tetten fra Oslo skapte fest fra første hardslått-strofe.” - Aslaug Ole
- tte Klausen\, [folkemusikk.no](http://folkemusikk.no) 2023.\n\nSiden 2021 
- har Gangar spilt over 100 konserter for publikummere i 14 forskjellige lan
- d\, inkludert USA og Australia. De har opptrådt på anerkjente festivaler
-  som Sziget Festival i Budapest\, Malakoff Rockefestival\, Rudolstadt Fest
- ival i Tyskland\, Folk Alliance International i USA\, Port Fairy Folk Fest
- ival i Australia og mange flere. Gangar ga ut sin debut-EP Tre Danser i 20
- 22\, og i 2023 slapp Gangar debutalbumet sitt Stubb på Heilo Records/Grap
- pa musikkforlag. Gangars andre plate\, Dreng\, ble gitt ut april 2026\, me
- d gjesteinnslag fra blant annet Tuva Syvertsen\, Bare Egil\, og Karl Segle
- m.\n\nTickets: https://revolveroslo.ticketco.events/no/nb/e/gangar__revolv
- er\n
-LOCATION:Revolver
-SUMMARY:Gangar 
-X-WR-CALNAME:oslogigguide
-X-WR-TIMEZONE:Europe/Oslo
-X-PUBLISHED-TTL:PT24H
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261207T161436Z
-UID:271cdb21-32b0-4807-96a4-30bb734033d9
+DTSTAMP:20261212T200934Z
+UID:b9e61212-61ff-4065-8ac2-d536fb704ea2
 DTSTART;TZID=Europe/Oslo:20270227T200000
 DTEND;TZID=Europe/Oslo:20270227T230000
 DESCRIPTION:Venue: Revolver\nTags: post-punk\, grunge\, shoegaze\n\nDet nye
