@@ -3,8 +3,8 @@ VERSION:2.0
 PRODID:icalendar-ruby
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
-DTSTAMP:20261213T201042Z
-UID:44923f0e-92fc-4a31-9ed2-e6e1ead6a035
+DTSTAMP:20261213T203059Z
+UID:7702f66e-1470-47ca-9147-eb47df41c87b
 DTSTART;TZID=Europe/Oslo:20270209T190000
 DTEND;TZID=Europe/Oslo:20270209T235900
 DESCRIPTION:Venue: Rockefeller\nTags: stonermetal\, psychedelicrock\, prog\
@@ -34,8 +34,8 @@ X-WR-TIMEZONE:Europe/Oslo
 X-PUBLISHED-TTL:PT24H
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261213T201042Z
-UID:ea4a7694-3867-40d3-9142-601f3c43a32c
+DTSTAMP:20261213T203059Z
+UID:f93bf48f-e1bf-45eb-bab6-37e2df87157b
 DTSTART;TZID=Europe/Oslo:20261217T190000
 DTEND;TZID=Europe/Oslo:20261217T220000
 DESCRIPTION:Venue: Parkteatret Scene\nTags: Metall\, Heavy Metal\n\n\n\nTic
@@ -47,8 +47,8 @@ X-WR-TIMEZONE:Europe/Oslo
 X-PUBLISHED-TTL:PT24H
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261213T201042Z
-UID:dfca890d-489b-467b-ae33-aa4d1a2ce5cb
+DTSTAMP:20261213T203059Z
+UID:224c4b96-0f2d-4a50-a3c1-dda2876ac7e6
 DTSTART;TZID=Europe/Oslo:20261216T200000
 DTEND;TZID=Europe/Oslo:20261216T230000
 DESCRIPTION:Venue: Vaterland\nTags: Postrock\, Rock\, Metal\n\nDe Sveitsisk
@@ -83,8 +83,8 @@ X-WR-TIMEZONE:Europe/Oslo
 X-PUBLISHED-TTL:PT24H
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261213T201042Z
-UID:0d6e9a84-b94f-48e6-9af7-e219a520f089
+DTSTAMP:20261213T203059Z
+UID:e0dab5cb-f5c0-4d81-85a8-f732c65db69a
 DTSTART;TZID=Europe/Oslo:20270115T190000
 DTEND;TZID=Europe/Oslo:20270115T235900
 DESCRIPTION:Venue: John Dee\nTags: psychedelicrock\, stonerrock\n\nI 2026 f
@@ -146,8 +146,8 @@ X-WR-TIMEZONE:Europe/Oslo
 X-PUBLISHED-TTL:PT24H
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261213T201042Z
-UID:f383e74f-a058-4f17-9ca4-80c99fe344a4
+DTSTAMP:20261213T203059Z
+UID:1d75b753-3724-4fde-88fc-b65b7192a9ce
 DTSTART;TZID=Europe/Oslo:20270324T190000
 DTEND;TZID=Europe/Oslo:20270324T235900
 DESCRIPTION:Venue: Sentrum Scene\nTags: darksynth\, synthwave\n\nCarpenter 
@@ -178,35 +178,8 @@ X-WR-TIMEZONE:Europe/Oslo
 X-PUBLISHED-TTL:PT24H
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261213T201042Z
-UID:cac7910d-1dcd-49bd-8630-a5320624fc7b
-DTSTART;TZID=Europe/Oslo:20270522T190000
-DTEND;TZID=Europe/Oslo:20270522T230000
-DESCRIPTION:Venue: BLÅ\nTags: slowcore\, rock\, indie\n\nCodeine til Norge
-  for første gang.\n\nEtter en kort Europaturné i 2023\, med utsolgte kon
- serter i London og Paris\, og nyere opptredener i Sør-Amerika og Japan\, 
- vender 90-tallsbandet Codeine tilbake for å spille et dusin konserter. Tu
- rneen markerer utgivelsen av Dessau\, et album som ble spilt inn i 1992\, 
- men først nylig utgitt av arkivplateselskapet Numero Group. Samtidig gis 
- bandets originale utgivelser på Sub Pop og Glitterhouse ut på nytt på r
- emastret vinyl.\n\nDette blir Codeines aller første konserter i Tyrkia\, 
- Sverige og Norge\, samt deres første opptredener i flere byer i Belgia\, 
- Frankrike\, Tyskland og Italia.\n\nMed utgivelsen av Frigid Stars LP i 199
- 0 var Codeine nærmest alene om å definere det som senere skulle bli kjen
- t som «slowcore». Albumet kom hele fem år før innflytelsesrike utgivel
- ser fra beslektede band som Low og Duster. Codeines langsomme\, lavmælte 
- og elegante låter bærer tekster som på urovekkende varsomt vis skildrer
-  depresjon og fremmedgjøring.\n\nBilletter i salg fra fredag kl 10:00.\n\
- nTickets: https://www.ticketmaster.no/event/codeine-billetter/1524541934\n
-LOCATION:BLÅ
-SUMMARY:Codeine (US)
-X-WR-CALNAME:oslogigguide
-X-WR-TIMEZONE:Europe/Oslo
-X-PUBLISHED-TTL:PT24H
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261213T201042Z
-UID:4fbfe444-14d2-45ff-9248-42086551732c
+DTSTAMP:20261213T203059Z
+UID:bb57d59b-c7e1-4678-873a-1e6647b57fc8
 DTSTART;TZID=Europe/Oslo:20270227T200000
 DTEND;TZID=Europe/Oslo:20270227T230000
 DESCRIPTION:Venue: Vaterland\nTags: Progressive\, Rock\, Shoegaze\n\nEtter 
@@ -234,8 +207,8 @@ X-WR-TIMEZONE:Europe/Oslo
 X-PUBLISHED-TTL:PT24H
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261213T201042Z
-UID:4b59b138-c82d-4827-bb90-f1596d4f7bb3
+DTSTAMP:20261213T203059Z
+UID:8ce8e205-343b-4aad-b30d-90cb41ffa09f
 DTSTART;TZID=Europe/Oslo:20270220T190000
 DTEND;TZID=Europe/Oslo:20270221T000000
 DESCRIPTION:Venue: Mir\nTags: Eksperimentelt\, Elektronisk-Goth-Pop-Dark-Va
@@ -299,8 +272,8 @@ X-WR-TIMEZONE:Europe/Oslo
 X-PUBLISHED-TTL:PT24H
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261213T201042Z
-UID:c6ea9f8c-4c4b-42d5-92d7-5987d2919d06
+DTSTAMP:20261213T203059Z
+UID:aa7b30de-35ef-4b1e-8171-42be72d7cdf7
 DTSTART;TZID=Europe/Oslo:20270306T200000
 DTEND;TZID=Europe/Oslo:20270306T230000
 DESCRIPTION:Venue: Vaterland\nTags: Newwave\, punkrock\, metal\n\nHelvetes 
@@ -343,8 +316,8 @@ X-WR-TIMEZONE:Europe/Oslo
 X-PUBLISHED-TTL:PT24H
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261213T201042Z
-UID:c6168ad4-033e-4e38-8bbc-40a195c3c801
+DTSTAMP:20261213T203059Z
+UID:a7c55459-751c-4ef2-8d7d-2c6573ec5565
 DTSTART;TZID=Europe/Oslo:20270306T200000
 DTEND;TZID=Europe/Oslo:20270306T230000
 DESCRIPTION:Venue: Revolver\nTags: shoegaze\, darkgaze\n\n\n19. februar sli
@@ -385,8 +358,8 @@ X-WR-TIMEZONE:Europe/Oslo
 X-PUBLISHED-TTL:PT24H
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261213T201042Z
-UID:edaa97df-35f5-4438-b2be-3fd8f5b60f09
+DTSTAMP:20261213T203059Z
+UID:57d9b482-fd0f-443d-a69a-dabe2f57bf19
 DTSTART;TZID=Europe/Oslo:20270408T190000
 DTEND;TZID=Europe/Oslo:20270408T220000
 DESCRIPTION:Venue: Parkteatret Scene\nTags: Rock\, Pop\n\n\n\nTickets: http
@@ -398,8 +371,8 @@ X-WR-TIMEZONE:Europe/Oslo
 X-PUBLISHED-TTL:PT24H
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261213T201042Z
-UID:d100f820-fac7-4721-b3aa-5c134a2f1415
+DTSTAMP:20261213T203059Z
+UID:26041e06-361f-4d45-95a5-257f5abde30c
 DTSTART;TZID=Europe/Oslo:20270502T200000
 DTEND;TZID=Europe/Oslo:20270502T230000
 DESCRIPTION:Venue: Revolver\nTags: punk\, garage\n\n“When I finally got t
@@ -428,8 +401,8 @@ X-WR-TIMEZONE:Europe/Oslo
 X-PUBLISHED-TTL:PT24H
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261213T201042Z
-UID:32314909-8e8b-4cbd-9e4d-c0d28acd41be
+DTSTAMP:20261213T203059Z
+UID:abe33f98-be87-457b-aaa4-bb04e5cdb929
 DTSTART;TZID=Europe/Oslo:20270227T200000
 DTEND;TZID=Europe/Oslo:20270227T230000
 DESCRIPTION:Venue: Revolver\nTags: post-punk\, grunge\, shoegaze\n\nDet nye
@@ -450,8 +423,8 @@ X-WR-TIMEZONE:Europe/Oslo
 X-PUBLISHED-TTL:PT24H
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261213T201042Z
-UID:a0e93cb3-26a0-404a-9935-1f6d87a4774e
+DTSTAMP:20261213T203059Z
+UID:a254dd4c-5802-437b-baca-02c0dc87b1dd
 DTSTART;TZID=Europe/Oslo:20270423T190000
 DTEND;TZID=Europe/Oslo:20270423T235900
 DESCRIPTION:Venue: Sentrum Scene\nTags: indie-folk\, singer-songwriter\n\nJ
@@ -475,6 +448,20 @@ DESCRIPTION:Venue: Sentrum Scene\nTags: indie-folk\, singer-songwriter\n\nJ
  5674\n
 LOCATION:Sentrum Scene
 SUMMARY:José González
+X-WR-CALNAME:oslogigguide
+X-WR-TIMEZONE:Europe/Oslo
+X-PUBLISHED-TTL:PT24H
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261213T203059Z
+UID:02eba8ef-eec3-45cd-8a14-b31086131f60
+DTSTART;TZID=Europe/Oslo:20270522T200000
+DTEND;TZID=Europe/Oslo:20270522T230000
+DESCRIPTION:Venue: Parkteatret Scene\nTags: electronic\, pop\n\n\n\nTickets
+ : https://www.ticketmaster.no/event/aiming-for-enrike-billetter/1683475176
+ \n
+LOCATION:Parkteatret Scene
+SUMMARY:Aiming for Enrike
 X-WR-CALNAME:oslogigguide
 X-WR-TIMEZONE:Europe/Oslo
 X-PUBLISHED-TTL:PT24H
