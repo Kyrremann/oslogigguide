@@ -3,8 +3,8 @@ VERSION:2.0
 PRODID:icalendar-ruby
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
-DTSTAMP:20261212T200934Z
-UID:c85abc55-88a6-49f3-b33b-24b997958ef0
+DTSTAMP:20261213T201042Z
+UID:44923f0e-92fc-4a31-9ed2-e6e1ead6a035
 DTSTART;TZID=Europe/Oslo:20270209T190000
 DTEND;TZID=Europe/Oslo:20270209T235900
 DESCRIPTION:Venue: Rockefeller\nTags: stonermetal\, psychedelicrock\, prog\
@@ -34,8 +34,8 @@ X-WR-TIMEZONE:Europe/Oslo
 X-PUBLISHED-TTL:PT24H
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261212T200934Z
-UID:21f10116-f965-4054-9155-df40e47b13fa
+DTSTAMP:20261213T201042Z
+UID:ea4a7694-3867-40d3-9142-601f3c43a32c
 DTSTART;TZID=Europe/Oslo:20261217T190000
 DTEND;TZID=Europe/Oslo:20261217T220000
 DESCRIPTION:Venue: Parkteatret Scene\nTags: Metall\, Heavy Metal\n\n\n\nTic
@@ -47,8 +47,8 @@ X-WR-TIMEZONE:Europe/Oslo
 X-PUBLISHED-TTL:PT24H
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261212T200934Z
-UID:cb01f0f3-1317-4129-bb57-5ab5a2e29adf
+DTSTAMP:20261213T201042Z
+UID:dfca890d-489b-467b-ae33-aa4d1a2ce5cb
 DTSTART;TZID=Europe/Oslo:20261216T200000
 DTEND;TZID=Europe/Oslo:20261216T230000
 DESCRIPTION:Venue: Vaterland\nTags: Postrock\, Rock\, Metal\n\nDe Sveitsisk
@@ -83,8 +83,8 @@ X-WR-TIMEZONE:Europe/Oslo
 X-PUBLISHED-TTL:PT24H
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261212T200934Z
-UID:e6da405a-4ea8-4265-8842-2a88f124dec0
+DTSTAMP:20261213T201042Z
+UID:0d6e9a84-b94f-48e6-9af7-e219a520f089
 DTSTART;TZID=Europe/Oslo:20270115T190000
 DTEND;TZID=Europe/Oslo:20270115T235900
 DESCRIPTION:Venue: John Dee\nTags: psychedelicrock\, stonerrock\n\nI 2026 f
@@ -146,22 +146,8 @@ X-WR-TIMEZONE:Europe/Oslo
 X-PUBLISHED-TTL:PT24H
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261212T200934Z
-UID:ccf96ea4-b2d1-4c81-908e-4b8d065f724f
-DTSTART;TZID=Europe/Oslo:20261212T200000
-DTEND;TZID=Europe/Oslo:20261212T230000
-DESCRIPTION:Venue: Parkteatret Scene\nTags: Dance/Elektronisk\, Club Dance\
- , julekonsert\n\n\n\nTickets: https://www.ticketmaster.no/event/lindstrom-
- little-drummer-boy-julekonsert-billetter/1146593878\n
-LOCATION:Parkteatret Scene
-SUMMARY:Lindstrøm: Little Drummer Boy 
-X-WR-CALNAME:oslogigguide
-X-WR-TIMEZONE:Europe/Oslo
-X-PUBLISHED-TTL:PT24H
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261212T200934Z
-UID:66a87639-94b4-4401-9728-9dde498eec34
+DTSTAMP:20261213T201042Z
+UID:f383e74f-a058-4f17-9ca4-80c99fe344a4
 DTSTART;TZID=Europe/Oslo:20270324T190000
 DTEND;TZID=Europe/Oslo:20270324T235900
 DESCRIPTION:Venue: Sentrum Scene\nTags: darksynth\, synthwave\n\nCarpenter 
@@ -192,8 +178,8 @@ X-WR-TIMEZONE:Europe/Oslo
 X-PUBLISHED-TTL:PT24H
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261212T200934Z
-UID:39ea5f2a-4fcc-4587-a452-c5247e77cc3c
+DTSTAMP:20261213T201042Z
+UID:cac7910d-1dcd-49bd-8630-a5320624fc7b
 DTSTART;TZID=Europe/Oslo:20270522T190000
 DTEND;TZID=Europe/Oslo:20270522T230000
 DESCRIPTION:Venue: BLÅ\nTags: slowcore\, rock\, indie\n\nCodeine til Norge
@@ -219,8 +205,8 @@ X-WR-TIMEZONE:Europe/Oslo
 X-PUBLISHED-TTL:PT24H
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261212T200934Z
-UID:459ac826-0604-40d8-8736-609207985a9b
+DTSTAMP:20261213T201042Z
+UID:4fbfe444-14d2-45ff-9248-42086551732c
 DTSTART;TZID=Europe/Oslo:20270227T200000
 DTEND;TZID=Europe/Oslo:20270227T230000
 DESCRIPTION:Venue: Vaterland\nTags: Progressive\, Rock\, Shoegaze\n\nEtter 
@@ -248,8 +234,8 @@ X-WR-TIMEZONE:Europe/Oslo
 X-PUBLISHED-TTL:PT24H
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261212T200934Z
-UID:6ee45d03-1f70-41b6-8adc-3837405014cb
+DTSTAMP:20261213T201042Z
+UID:4b59b138-c82d-4827-bb90-f1596d4f7bb3
 DTSTART;TZID=Europe/Oslo:20270220T190000
 DTEND;TZID=Europe/Oslo:20270221T000000
 DESCRIPTION:Venue: Mir\nTags: Eksperimentelt\, Elektronisk-Goth-Pop-Dark-Va
@@ -313,8 +299,8 @@ X-WR-TIMEZONE:Europe/Oslo
 X-PUBLISHED-TTL:PT24H
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261212T200934Z
-UID:94e8ee22-773f-4c67-b14e-a7df8315807a
+DTSTAMP:20261213T201042Z
+UID:c6ea9f8c-4c4b-42d5-92d7-5987d2919d06
 DTSTART;TZID=Europe/Oslo:20270306T200000
 DTEND;TZID=Europe/Oslo:20270306T230000
 DESCRIPTION:Venue: Vaterland\nTags: Newwave\, punkrock\, metal\n\nHelvetes 
@@ -357,8 +343,8 @@ X-WR-TIMEZONE:Europe/Oslo
 X-PUBLISHED-TTL:PT24H
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261212T200934Z
-UID:62dc60e1-5452-4270-abfb-5e8ad0d17fd7
+DTSTAMP:20261213T201042Z
+UID:c6168ad4-033e-4e38-8bbc-40a195c3c801
 DTSTART;TZID=Europe/Oslo:20270306T200000
 DTEND;TZID=Europe/Oslo:20270306T230000
 DESCRIPTION:Venue: Revolver\nTags: shoegaze\, darkgaze\n\n\n19. februar sli
@@ -399,8 +385,8 @@ X-WR-TIMEZONE:Europe/Oslo
 X-PUBLISHED-TTL:PT24H
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261212T200934Z
-UID:baf35f8a-af7f-4bf8-a240-15f2d20e81b3
+DTSTAMP:20261213T201042Z
+UID:edaa97df-35f5-4438-b2be-3fd8f5b60f09
 DTSTART;TZID=Europe/Oslo:20270408T190000
 DTEND;TZID=Europe/Oslo:20270408T220000
 DESCRIPTION:Venue: Parkteatret Scene\nTags: Rock\, Pop\n\n\n\nTickets: http
@@ -412,8 +398,8 @@ X-WR-TIMEZONE:Europe/Oslo
 X-PUBLISHED-TTL:PT24H
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261212T200934Z
-UID:1d2ae13a-3018-4f98-b93d-b46159a1420d
+DTSTAMP:20261213T201042Z
+UID:d100f820-fac7-4721-b3aa-5c134a2f1415
 DTSTART;TZID=Europe/Oslo:20270502T200000
 DTEND;TZID=Europe/Oslo:20270502T230000
 DESCRIPTION:Venue: Revolver\nTags: punk\, garage\n\n“When I finally got t
@@ -442,8 +428,8 @@ X-WR-TIMEZONE:Europe/Oslo
 X-PUBLISHED-TTL:PT24H
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261212T200934Z
-UID:b9e61212-61ff-4065-8ac2-d536fb704ea2
+DTSTAMP:20261213T201042Z
+UID:32314909-8e8b-4cbd-9e4d-c0d28acd41be
 DTSTART;TZID=Europe/Oslo:20270227T200000
 DTEND;TZID=Europe/Oslo:20270227T230000
 DESCRIPTION:Venue: Revolver\nTags: post-punk\, grunge\, shoegaze\n\nDet nye
@@ -459,6 +445,36 @@ DESCRIPTION:Venue: Revolver\nTags: post-punk\, grunge\, shoegaze\n\nDet nye
  no/nb/e/bleach_girls__revolver\n
 LOCATION:Revolver
 SUMMARY:Bleach Girls 
+X-WR-CALNAME:oslogigguide
+X-WR-TIMEZONE:Europe/Oslo
+X-PUBLISHED-TTL:PT24H
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261213T201042Z
+UID:a0e93cb3-26a0-404a-9935-1f6d87a4774e
+DTSTART;TZID=Europe/Oslo:20270423T190000
+DTEND;TZID=Europe/Oslo:20270423T235900
+DESCRIPTION:Venue: Sentrum Scene\nTags: indie-folk\, singer-songwriter\n\nJ
+ osé González kommer til Sentrum Scene fredag 23. april! Han regnes som e
+ n av vår tids mest fengslende liveartister. \n\nMed kun stemme og gitar s
+ kaper han en konsertopplevelse som beveger seg mellom nedstrippet intimite
+ t og et rikt\, dynamisk lydbilde. Med intrikate rytmer og et presist uttry
+ kk fyller han rommet og holder publikum trollbundet.\n\nSiden debutalbumet
+  *Veneer* (2003)\, med låter som «Heartbeats» og «Crosses»\, har Gonz
+ ález bygget en solid internasjonal karriere. Nå er han aktuell med sitt 
+ femte album *Against The Dying Of The Light*.\n\n--\n\nBill. kr. 545\,- + 
+ bill.avg.\n\n18 års aldersgrense med legitimasjonsplikt. Ingen vergeordni
+ ng. Gyldig legitimasjon er fysisk nasjonalt ID-kort\, pass\, fysisk fører
+ kort eller bankkort med bilde. Digital legitimasjon (digitalt førerkort e
+ ller Bank-ID) eller bilde av legitimasjon er ikke gyldig legitimasjon.\n\n
+ Billetter gir tilgang til både ståplasser i hovedsal samt unummererte si
+ tteplasser på galleriet\, tilgjengelig etter først til mølla-prinsippet
+ .\n\nDørene åpner kl. 19.00. Arrangementet starter ca. 1 time etter dør
+ ene åpner. NB! Det anbefales å komme i god tid før arrangementet starte
+ r da det kan bli kø.\n\nTickets: https://www.ticketmaster.no/event/122762
+ 5674\n
+LOCATION:Sentrum Scene
+SUMMARY:José González
 X-WR-CALNAME:oslogigguide
 X-WR-TIMEZONE:Europe/Oslo
 X-PUBLISHED-TTL:PT24H
