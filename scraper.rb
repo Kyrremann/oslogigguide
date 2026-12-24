@@ -148,6 +148,8 @@ else
       next if merged.include?(match)
 
       merged << match
+      next unless old_events.include?(tm_event.id)
+
       tm_event.merge_from(match)
       events.delete(match)
     end
