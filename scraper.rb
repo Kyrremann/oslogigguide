@@ -64,6 +64,13 @@ urls = [
   }
 ]
 
+ticketmaster_sources = [
+  {
+    'url': 'https://app.ticketmaster.com/discovery/v2/events.json',
+    'name': 'Ticketmaster Oslo'
+  }
+]
+
 old_events = Dir.entries('_data/events').select { |f| File.file?("_data/events/#{f}") }.map { |f| f.sub('.json', '') }
 events = []
 
@@ -82,6 +89,72 @@ urls.each do |source|
   end
 end
 
+# Scrape Ticketmaster (early-warning source). Paginates and respects rate limits.
+api_key = ENV['TICKETMASTER_API_KEY']
+if api_key.nil? || api_key.empty?
+  puts 'TICKETMASTER_API_KEY not set, skipping Ticketmaster.'
+else
+  ticketmaster_events = []
+  ticketmaster_sources.each do |source|
+    page = 0
+    loop do
+      query = {
+        apikey: api_key,
+        city: 'Oslo',
+        countryCode: 'NO',
+        locale: '*',
+        classificationName: 'music',
+        size: 100,
+        sort: 'date,asc',
+        page: page
+      }
+
+      response = HTTParty.get(source[:url], query: query)
+      raise "Ticketmaster: HTTP #{response.code}" unless response.success?
+
+      payload = JSON.parse(response.body)
+      results = payload.dig('_embedded', 'events') || []
+
+      if ENV['TM_DEBUG']
+        results.each_with_object(Hash.new(0)) { |e, h| h[e.dig('_embedded', 'venues', 0, 'name')] += 1 }
+               .sort_by { |_, c| -c }
+               .each { |name, count| puts "[TM debug] #{name}: #{count}" }
+      end
+
+      results.each do |event|
+        tm_event = Event.from_ticketmaster(event)
+        ticketmaster_events << tm_event if tm_event
+      end
+
+      total_pages = payload.dig('page', 'totalPages') || 1
+      page += 1
+      break if page >= total_pages || results.empty?
+
+      sleep 0.3 # stay under 5 req/sec
+    end
+  end
+
+  ticketmaster_events.reject!(&:nil?)
+
+  puts "Scraped #{ticketmaster_events.length} Ticketmaster events."
+
+  by_ticket = events.select(&:ticket_key).to_h { |e| [e.ticket_key, e] }
+  by_name = events.to_h { |e| [e.match_key, e] }
+  merged = []
+
+  ticketmaster_events.each do |tm_event|
+    match = by_ticket[tm_event.ticket_key] || by_name[tm_event.match_key]
+    if match
+      next if merged.include?(match)
+
+      merged << match
+      tm_event.merge_from(match)
+      events.delete(match)
+    end
+    events << tm_event
+  end
+end
+
 events.sort_by!(&:start_time)
 
 File.open('_data/metadata.json', 'w') do |file|
@@ -96,10 +169,9 @@ new_events = events.reject { |event| old_events.include?(event.id) }
 p "Found #{new_events.length} new events."
 
 updated_events = events.select do |event|
-  old_event_id = old_events.find { |oe| oe['id'] == event.id }
-  next false if old_event_id.nil?
+  next false unless old_events.include?(event.id)
 
-  old_event = Event.new(JSON.parse(File.read("_data/events/#{old_event_id}.json")))
+  old_event = JSON.parse(File.read("_data/events/#{event.id}.json"))
   event.has_changed(old_event)
 end
 
@@ -133,7 +205,9 @@ rss = RSS::Maker.make('atom') do |maker|
     change = ''
 
     if event.updated
-      change = "<p>#{event.change[0]} changed from "#{event.change[1]}" to "#{event.send(event.change[0])}".</p>"
+      field, old_value = event.change
+      new_value = field == 'venue' ? event.venue.name : event.send(field)
+      change = %(<p>#{field} changed from "#{old_value}" to "#{new_value}".</p>)
     end
 
     maker.items.new_item do |item|

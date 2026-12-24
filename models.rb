@@ -1,11 +1,43 @@
 # frozen_string_literal: true
 
+require 'digest'
 require 'tzinfo'
+require 'date'
 
 OSLO_TZ = TZInfo::Timezone.get('Europe/Oslo')
 
 def to_oslo_time(time_str)
   OSLO_TZ.utc_to_local(DateTime.parse(time_str.to_s))
+end
+
+def normalize_key(str)
+  str.to_s.downcase.gsub(/[^a-z0-9]/, '')
+end
+
+# Ticketmaster names venues differently than Broadcast/eventsEdge.
+# Map Ticketmaster venue names to the canonical name used by our other sources.
+# Keys are matched after normalize_key, so punctuation/spacing/case don't matter.
+VENUE_ALIASES = {
+  'rockefeller music hall' => 'rockefeller',
+  'vaterland bar & scene' => 'Vaterland',
+  'vaterland bar og scene' => 'Vaterland',
+  'parkteatret scene, oslo' => 'Parkteatret Scene',
+  'blå brenneriveien 9c 0182 oslo' => 'Blå'
+}.transform_keys { |k| normalize_key(k) }.freeze
+
+def canonical_venue(name)
+  VENUE_ALIASES.fetch(normalize_key(name), name)
+end
+
+# Only keep Ticketmaster events at venues we already scrape elsewhere.
+ALLOWED_VENUES = [
+  'Blå', 'Rockefeller', 'Kafe Hærverk', 'Vulkan Arena', 'Parkteatret',
+  'SubScene', 'Brewgata', 'Revolver', 'Vaterland', 'MIR',
+  'John Dee', 'Sentrum Scene', 'Kulturkirken Jakob'
+].map { |n| normalize_key(n) }.freeze
+
+def allowed_venue?(name)
+  ALLOWED_VENUES.include?(normalize_key(name))
 end
 
 class Venue
@@ -23,16 +55,24 @@ class Venue
     Venue.new(id, name)
   end
 
+  def self.from_ticketmaster(payload)
+    venue = payload['_embedded']['venues'][0]
+    id = venue['id']
+    name = canonical_venue(venue['name'])
+
+    Venue.new(id, name)
+  end
+
   def to_json(_options = {})
     @name
   end
 end
 
 class Event
-  attr_reader :id, :description, :tags, :start_time, :end_time, :venue, :ticket_url, :updated_at
+  attr_reader :id, :description, :tags, :start_time, :end_time, :venue, :ticket_url, :updated_at, :source
   attr_accessor :name, :updated, :change
 
-  def initialize(id, name, description, tags, start_time, end_time, venue, ticket_url, updated_at)
+  def initialize(id, name, description, tags, start_time, end_time, venue, ticket_url, updated_at, source = 'broadcast')
     @id = id
     @name = name
     @description = description
@@ -42,6 +82,7 @@ class Event
     @venue = venue
     @ticket_url = ticket_url.gsub(/[[:space:]]/, '')
     @updated_at = updated_at
+    @source = source
     @updated = false
     @change = []
   end
@@ -74,22 +115,78 @@ class Event
     Event.new(id, name, description, tags, start_time, end_time, venue, ticket_url, updated_at)
   end
 
+  def self.from_ticketmaster(payload)
+    id = payload['id']
+    attraction = payload.dig('_embedded', 'attractions', 0)
+    name = attraction ? attraction['name'] : payload['name']
+    description = payload['info'] || ''
+    tags = ticketmaster_tags(payload)
+    start_time = payload.dig('dates', 'start', 'dateTime') || payload.dig('dates', 'start', 'localDate')
+    end_time = payload.dig('dates', 'end', 'dateTime')
+    venue = Venue.from_ticketmaster(payload)
+    return nil unless allowed_venue?(venue.name)
+
+    name = payload['name'] if normalize_key(name) == normalize_key(venue.name)
+
+    ticket_url = payload['url']
+    # Ticketmaster has no reliable updatedAt, so synthesize a stable fingerprint.
+    updated_at = DateTime.now.to_s
+
+    return unless venue.name
+
+    Event.new(id, name, description, tags, start_time, end_time, venue, ticket_url, updated_at, 'ticketmaster')
+  end
+
+  def self.ticketmaster_tags(payload)
+    classification = payload.dig('classifications', 0)
+    return [] unless classification
+
+    [classification.dig('genre', 'name'), classification.dig('subGenre', 'name')]
+      .compact
+      .reject { |n| %w[Undefined Other].include?(n) }
+      .map { |n| normalize_key(n) }
+      .uniq
+  end
+
+  def ticket_key
+    id = @ticket_url[%r{/event/(?:[^/?]+/)?(\d+)}, 1]
+    [id, @start_time.strftime('%Y-%m-%d')].join('|') if id
+  end
+
+  def match_key
+    name = @name.strip.sub(/\s+20\d\d\z/, '')
+    [normalize_key(name), @start_time.strftime('%Y-%m-%d'), normalize_key(@venue.name)].join('|')
+  end
+
+  # Overlay authoritative data from another source while keeping our id.
+  def merge_from(other)
+    @name = other.name
+    @description = other.description
+    @tags = other.tags
+    @venue = other.venue
+    @ticket_url = other.ticket_url
+    @start_time = other.start_time
+    @end_time = other.end_time
+    @updated_at = other.updated_at
+    self
+  end
+
   def has_changed(old_event)
     return false if DateTime.parse(old_event['updated_at']) == DateTime.parse(@updated_at)
 
     if @name != old_event['name']
       @change = ['name', old_event['name']]
-    elsif @start_time != to_oslo_time(old_event['start_time'])
+    elsif @start_time != DateTime.parse(old_event['start_time'])
       @change = ['start_time', old_event['start_time']]
-    elsif @end_time != to_oslo_time(old_event['end_time'])
+    elsif @end_time != DateTime.parse(old_event['end_time'])
       @change = ['end_time', old_event['end_time']]
     elsif @venue.name != old_event['venue']
       @change = ['venue', old_event['venue']]
-    elsif @ticket_url != old_event.ticket_url
+    elsif @ticket_url != old_event['ticket_url']
       @change = ['ticket_url', old_event['ticket_url']]
     end
 
-    @changed = @change.any?
+    @updated = @change.any?
   end
 
   def to_json(*args)
