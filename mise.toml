@@ -1,2 +1,15 @@
 [tools]
-ruby = "3.4"
+ruby = "3"
+
+[tasks."scrape"]
+description = "Scrape locally"
+# run = "fnox exec -- bundle exec scraper.rb"
+run = "bundle exec scraper.rb"
+env._.file = ".env"
+
+[tasks.clean]
+description = "Reset events to last commit"
+run = [
+  "git restore --staged --worktree _data feed.xml",
+  "git clean -fd _data/events",
+]
