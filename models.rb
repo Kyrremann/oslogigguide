@@ -31,7 +31,7 @@ end
 
 # Only keep Ticketmaster events at venues we already scrape elsewhere.
 ALLOWED_VENUES = [
-  'Blå', 'Rockefeller', 'Kafe Hærverk', 'Vulkan Arena', 'Parkteatret',
+  'Blå', 'Rockefeller', 'Kafe Hærverk', 'Vulkan Arena', 'Parkteatret Scene',
   'SubScene', 'Brewgata', 'Revolver', 'Vaterland', 'MIR',
   'John Dee', 'Sentrum Scene', 'Kulturkirken Jakob'
 ].map { |n| normalize_key(n) }.freeze
