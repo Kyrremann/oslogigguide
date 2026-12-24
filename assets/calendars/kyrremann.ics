@@ -3,8 +3,8 @@ VERSION:2.0
 PRODID:icalendar-ruby
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
-DTSTAMP:20261213T203059Z
-UID:7702f66e-1470-47ca-9147-eb47df41c87b
+DTSTAMP:20261224T114618Z
+UID:2a178c7f-ddf7-49d6-9663-6444c9ef26ac
 DTSTART;TZID=Europe/Oslo:20270209T190000
 DTEND;TZID=Europe/Oslo:20270209T235900
 DESCRIPTION:Venue: Rockefeller\nTags: stonermetal\, psychedelicrock\, prog\
@@ -34,57 +34,8 @@ X-WR-TIMEZONE:Europe/Oslo
 X-PUBLISHED-TTL:PT24H
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261213T203059Z
-UID:f93bf48f-e1bf-45eb-bab6-37e2df87157b
-DTSTART;TZID=Europe/Oslo:20261217T190000
-DTEND;TZID=Europe/Oslo:20261217T220000
-DESCRIPTION:Venue: Parkteatret Scene\nTags: Metall\, Heavy Metal\n\n\n\nTic
- kets: https://www.ticketmaster.no/event/the-ocean-billetter/223512854\n
-LOCATION:Parkteatret Scene
-SUMMARY:The Ocean
-X-WR-CALNAME:oslogigguide
-X-WR-TIMEZONE:Europe/Oslo
-X-PUBLISHED-TTL:PT24H
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261213T203059Z
-UID:224c4b96-0f2d-4a50-a3c1-dda2876ac7e6
-DTSTART;TZID=Europe/Oslo:20261216T200000
-DTEND;TZID=Europe/Oslo:20261216T230000
-DESCRIPTION:Venue: Vaterland\nTags: Postrock\, Rock\, Metal\n\nDe Sveitsisk
- e post-rockerne i Hubris har sitt utspring i tradisjonsrike Fribourg hvor 
- de kom sammen i 2014. Instrumental-bandet er kjent for en stil hvor de bla
- nder den eksperimentelle siden fra post-rock med elektronisk atmosfære og
-  elementer fra prog og metall. Band som Woodkid\, Jon Hopkins og The Conto
- rtionist flyter alle rundt i den dype sekken av inspirasjoner og bidrar ti
- l et sluttresultat som til tross for prosjektet navn maner til introspeksj
- on. Kvartetten setter sin musikalske identitet gjennom lengden på komposi
- sjonene som gir godt rom for hele følelsesregisteret underbygget av alt f
- ra det fløyelsmyke til rå kraft. \n\nDe har blitt sammenlignet med band 
- som Sigur Rós og Long Distance Calling\, som er relativt treffende all de
- n tid mikser av poetisk atmosfære og rå energi er utbredte virkemidler i
-  post-rock. I de senere år har imidlertid bandet tråkket lengre inn i ro
- ck og metal-skogen\, som i kombinasjon med en god dose elektronika har sat
- t Hubris av gårde på sin helt egne sti. En sti som leder til gåsehud\, 
- indre reise og pur eufori for den som kommer i kontakt med bandets fortryl
- lende energier. \n\n--------------\n\nSimple Suns er et instrumentalt band
-  fra Oslo som skaper intense og atmosfæriske lydlandskap i skjæringspunk
- tet mellom post-rock og eksperimentell alternativ rock. Inspirert av band 
- som Godspeed You! Black Emperor\, Mogwai og Russian Circles bygger musikke
- n seg opp gjennom drivende rytmer\, massive lydvegger og langsomt eskalere
- nde klimaks. Resultatet er et uttrykk som beveger seg fra det stillferdige
-  og hypnotiske til det eksplosive og kraftfulle – musikk som oppleves be
- st i rommet\, der dynamikken og energien virkelig får utfolde seg.\n\nTic
- kets: https://www.ticketmaster.no/event/1222047956\n
-LOCATION:Vaterland
-SUMMARY:Hubris (SUI) + Simple Suns (NO)
-X-WR-CALNAME:oslogigguide
-X-WR-TIMEZONE:Europe/Oslo
-X-PUBLISHED-TTL:PT24H
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261213T203059Z
-UID:e0dab5cb-f5c0-4d81-85a8-f732c65db69a
+DTSTAMP:20261224T114618Z
+UID:e9764607-83b3-42e6-87b6-cf3cd09f32b2
 DTSTART;TZID=Europe/Oslo:20270115T190000
 DTEND;TZID=Europe/Oslo:20270115T235900
 DESCRIPTION:Venue: John Dee\nTags: psychedelicrock\, stonerrock\n\nI 2026 f
@@ -146,31 +97,27 @@ X-WR-TIMEZONE:Europe/Oslo
 X-PUBLISHED-TTL:PT24H
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261213T203059Z
-UID:1d75b753-3724-4fde-88fc-b65b7192a9ce
+DTSTAMP:20261224T114618Z
+UID:38ccbfc0-aded-4ad5-b249-a47e7615a7ba
 DTSTART;TZID=Europe/Oslo:20270324T190000
 DTEND;TZID=Europe/Oslo:20270324T235900
-DESCRIPTION:Venue: Sentrum Scene\nTags: darksynth\, synthwave\n\nCarpenter 
- Brut blander elektronika\, metal og 80-tallets popkultur til et unikt univ
- ers som er både mørkt og energisk. Siden 2015 har han etablert seg som e
- n av de ledende artistene på den internasjonale synthwave-scenen\, med en
-  kraftfull og kompromissløs sound.\n\nInspirert av John Carpenter og Dari
- o Argento så vel som Slayer og Justice\, har Carpenter Brut skapt en gjen
- nomført\, stilisert og mørk verden i skjæringspunktet mellom retrothril
- lere\, glam metal og futuristisk dystopi.\n\nMed *Leather Temple* avslutte
- r han trilogien som startet med *Leather Teeth* (2018) og *Leather Terror*
-  (2022)\, og leverer et komplett verk som både er et konseptalbum\, sound
- tracket til en imaginær film og en postapokalyptisk grafisk opplevelse.\n
- \n--\n\nBill. kr. 495\,- + bill.avg.\n\n18 års aldersgrense med legitimas
- jonsplikt. Ingen vergeordning. Gyldig legitimasjon er fysisk nasjonalt ID-
- kort\, pass\, fysisk førerkort eller bankkort med bilde. Digital legitima
- sjon (digitalt førerkort eller Bank-ID) eller bilde av legitimasjon er ik
- ke gyldig legitimasjon.\n\nBilletter gir tilgang til både ståplasser i h
- ovedsal samt unummererte sitteplasser på galleriet\, tilgjengelig etter f
- ørst til mølla-prinsippet. \n\nDørene åpner kl. 19.00. Arrangementet s
- tarter ca. 1 time etter dørene åpner. NB! Det anbefales å komme i god t
- id før arrangementet starter da det kan bli kø.\n\nTickets: https://www.
- ticketmaster.no/event/1612465240\n
+DESCRIPTION:Venue: Sentrum Scene\nTags: darksynth\, synthwave\n\n**Konserte
+ n med Carpenter Brut på Sentrum Scene onsdag 24. mars 2027 er dessverre a
+ vlyst. Billettkjøpere mottar informasjon på e-post fra post@mail.rockefe
+ ller.no til e-postadressen tilknyttet billettkjøperens Ticketmaster-konto
+ . Sjekk spam-mappen dersom du ikke finner e-posten.**\n\n--\n\nCarpenter B
+ rut blander elektronika\, metal og 80-tallets popkultur til et unikt unive
+ rs som er både mørkt og energisk. Siden 2015 har han etablert seg som en
+  av de ledende artistene på den internasjonale synthwave-scenen\, med en 
+ kraftfull og kompromissløs sound.\n\nInspirert av John Carpenter og Dario
+  Argento så vel som Slayer og Justice\, har Carpenter Brut skapt en gjenn
+ omført\, stilisert og mørk verden i skjæringspunktet mellom retrothrill
+ ere\, glam metal og futuristisk dystopi.\n\nMed *Leather Temple* avslutter
+  han trilogien som startet med *Leather Teeth* (2018) og *Leather Terror* 
+ (2022)\, og leverer et komplett verk som både er et konseptalbum\, soundt
+ racket til en imaginær film og en postapokalyptisk grafisk opplevelse.\n\
+ n--\n\nBill. kr. 495\,- + bill.avg.\n\n\nTickets: https://www.ticketmaster
+ .no/event/1612465240\n
 LOCATION:Sentrum Scene
 SUMMARY:Carpenter Brut
 X-WR-CALNAME:oslogigguide
@@ -178,8 +125,8 @@ X-WR-TIMEZONE:Europe/Oslo
 X-PUBLISHED-TTL:PT24H
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261213T203059Z
-UID:bb57d59b-c7e1-4678-873a-1e6647b57fc8
+DTSTAMP:20261224T114618Z
+UID:c23f2e3d-98b0-44b1-a89c-b31a217d4b41
 DTSTART;TZID=Europe/Oslo:20270227T200000
 DTEND;TZID=Europe/Oslo:20270227T230000
 DESCRIPTION:Venue: Vaterland\nTags: Progressive\, Rock\, Shoegaze\n\nEtter 
@@ -207,8 +154,8 @@ X-WR-TIMEZONE:Europe/Oslo
 X-PUBLISHED-TTL:PT24H
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261213T203059Z
-UID:8ce8e205-343b-4aad-b30d-90cb41ffa09f
+DTSTAMP:20261224T114618Z
+UID:900680a6-89ce-4adc-a50f-1be0dd214fcb
 DTSTART;TZID=Europe/Oslo:20270220T190000
 DTEND;TZID=Europe/Oslo:20270221T000000
 DESCRIPTION:Venue: Mir\nTags: Eksperimentelt\, Elektronisk-Goth-Pop-Dark-Va
@@ -272,8 +219,8 @@ X-WR-TIMEZONE:Europe/Oslo
 X-PUBLISHED-TTL:PT24H
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261213T203059Z
-UID:aa7b30de-35ef-4b1e-8171-42be72d7cdf7
+DTSTAMP:20261224T114618Z
+UID:63dae3b3-71b5-4067-9bce-c69cfc79a53b
 DTSTART;TZID=Europe/Oslo:20270306T200000
 DTEND;TZID=Europe/Oslo:20270306T230000
 DESCRIPTION:Venue: Vaterland\nTags: Newwave\, punkrock\, metal\n\nHelvetes 
@@ -316,8 +263,8 @@ X-WR-TIMEZONE:Europe/Oslo
 X-PUBLISHED-TTL:PT24H
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261213T203059Z
-UID:a7c55459-751c-4ef2-8d7d-2c6573ec5565
+DTSTAMP:20261224T114618Z
+UID:11988a93-6a79-47f0-a119-63d635b41507
 DTSTART;TZID=Europe/Oslo:20270306T200000
 DTEND;TZID=Europe/Oslo:20270306T230000
 DESCRIPTION:Venue: Revolver\nTags: shoegaze\, darkgaze\n\n\n19. februar sli
@@ -358,8 +305,8 @@ X-WR-TIMEZONE:Europe/Oslo
 X-PUBLISHED-TTL:PT24H
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261213T203059Z
-UID:57d9b482-fd0f-443d-a69a-dabe2f57bf19
+DTSTAMP:20261224T114618Z
+UID:4c34f4b2-8ca3-4a71-9026-2338be415caf
 DTSTART;TZID=Europe/Oslo:20270408T190000
 DTEND;TZID=Europe/Oslo:20270408T220000
 DESCRIPTION:Venue: Parkteatret Scene\nTags: Rock\, Pop\n\n\n\nTickets: http
@@ -371,8 +318,8 @@ X-WR-TIMEZONE:Europe/Oslo
 X-PUBLISHED-TTL:PT24H
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261213T203059Z
-UID:26041e06-361f-4d45-95a5-257f5abde30c
+DTSTAMP:20261224T114618Z
+UID:fa3c6aec-78e6-448e-8a04-517995ce7164
 DTSTART;TZID=Europe/Oslo:20270502T200000
 DTEND;TZID=Europe/Oslo:20270502T230000
 DESCRIPTION:Venue: Revolver\nTags: punk\, garage\n\n“When I finally got t
@@ -401,8 +348,8 @@ X-WR-TIMEZONE:Europe/Oslo
 X-PUBLISHED-TTL:PT24H
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261213T203059Z
-UID:abe33f98-be87-457b-aaa4-bb04e5cdb929
+DTSTAMP:20261224T114618Z
+UID:56dab7ca-5e85-4e85-a224-48b7bee8c4d2
 DTSTART;TZID=Europe/Oslo:20270227T200000
 DTEND;TZID=Europe/Oslo:20270227T230000
 DESCRIPTION:Venue: Revolver\nTags: post-punk\, grunge\, shoegaze\n\nDet nye
@@ -423,8 +370,8 @@ X-WR-TIMEZONE:Europe/Oslo
 X-PUBLISHED-TTL:PT24H
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261213T203059Z
-UID:a254dd4c-5802-437b-baca-02c0dc87b1dd
+DTSTAMP:20261224T114618Z
+UID:e25929d2-79b4-4d3f-b90f-6ea7fa02d3bd
 DTSTART;TZID=Europe/Oslo:20270423T190000
 DTEND;TZID=Europe/Oslo:20270423T235900
 DESCRIPTION:Venue: Sentrum Scene\nTags: indie-folk\, singer-songwriter\n\nJ
@@ -453,8 +400,8 @@ X-WR-TIMEZONE:Europe/Oslo
 X-PUBLISHED-TTL:PT24H
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261213T203059Z
-UID:02eba8ef-eec3-45cd-8a14-b31086131f60
+DTSTAMP:20261224T114618Z
+UID:e5350472-53d4-4e9b-900e-fbfb99812afd
 DTSTART;TZID=Europe/Oslo:20270522T200000
 DTEND;TZID=Europe/Oslo:20270522T230000
 DESCRIPTION:Venue: Parkteatret Scene\nTags: electronic\, pop\n\n\n\nTickets
